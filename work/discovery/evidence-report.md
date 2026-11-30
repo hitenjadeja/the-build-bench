@@ -1,11 +1,11 @@
 # Harness discovery evidence report
 
-Run date: 2026-11-23
+Run date: 2026-11-30
 
 This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 
-- Proposed candidates: 17
-- Exact duplicates excluded: 24
+- Proposed candidates: 18
+- Exact duplicates excluded: 23
 - Fuzzy matches flagged, never merged: 0
 - Partial lanes: none
 
@@ -34,7 +34,6 @@ This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 - Codewhale (codewhale-hq): canonical URL
 - oh-my-pi (can1357): repository identity, normalised name + company
 - continue (continuedev): repository identity, normalised name + company
-- context-mode (mksglu): repository identity, normalised name + company
 
 ## Fuzzy flags
 

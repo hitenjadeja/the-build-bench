@@ -1,7 +1,7 @@
 # official-sources
 
 Status: COMPLETE
-Run date: 2026-11-23
+Run date: 2026-11-30
 Mode: network dry run
 
 | name | company | capability | canonical URL | repository URL | evidence URL | notes |
@@ -414,6 +414,11 @@ Mode: network dry run
 | Mini Harness | phuryn | Agent orchestration, Tool use, Context management | https://github.com/phuryn/mini-harness | https://github.com/phuryn/mini-harness | https://github.com/phuryn/mini-harness | Published source-verified; last verified 2026-11-20. |
 | Airlock | lemonadesaltbagel | Safety controls, Tool use, Agent orchestration | https://github.com/lemonadesaltbagel/airlock | https://github.com/lemonadesaltbagel/airlock | https://github.com/lemonadesaltbagel/airlock | Published source-verified; last verified 2026-11-20. |
 | g-harness-evals | Garry Tan | Evaluation | https://github.com/garrytan/g-harness-evals | https://github.com/garrytan/g-harness-evals | https://github.com/garrytan/g-harness-evals | Published source-verified; last verified 2026-11-20. |
+| Kangentic | Kangentic | Agent orchestration, Safety & approvals, Repository operations | https://kangentic.com/ | https://github.com/Kangentic/kangentic | https://kangentic.com/ | Published source-verified; last verified 2026-11-27. |
+| Agent Loop | yusugomori | Agent orchestration, Repository operations, Code review | https://agent-loop.dev/ | https://github.com/yusugomori/agent-loop | https://agent-loop.dev/ | Published source-verified; last verified 2026-11-27. |
+| bailout | storozhenko98 | Tool use, Terminal automation, Agent orchestration | https://bailout.dev/ | https://github.com/storozhenko98/bailout | https://bailout.dev/ | Published source-verified; last verified 2026-11-27. |
+| Lancer Harness | raylee-ai | Agent orchestration, Context management, Safety & approvals | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | Published source-verified; last verified 2026-11-27. |
+| Hero Agent | Hero Studios | Agent orchestration, Context management, Repository operations | https://herostudios.dev/products/hero-agent/ | null | https://herostudios.dev/products/hero-agent/ | Published source-verified; last verified 2026-11-27. |
 | Codex | OpenAI | Repository operations | https://developers.openai.com/codex/ | https://github.com/openai/codex | https://github.com/openai/codex | Repository identity reachable; default branch main. |
 | Claude Code | Anthropic | Repository operations | https://code.claude.com/docs/en/overview | https://github.com/anthropics/claude-code | https://github.com/anthropics/claude-code | Repository identity reachable; default branch main. |
 | Grok Build | SpaceXAI | Repository operations | https://x.ai/cli | https://github.com/xai-org/grok-build | https://github.com/xai-org/grok-build | Repository identity reachable; default branch main. |
@@ -476,7 +481,7 @@ Mode: network dry run
 | nanobot | HKUDS | Agent runtime | https://github.com/HKUDS/nanobot | https://github.com/HKUDS/nanobot | https://github.com/HKUDS/nanobot | Repository identity reachable; default branch main. |
 | CowAgent | Zhayujie | Agent runtime | https://github.com/zhayujie/CowAgent | https://github.com/zhayujie/CowAgent | https://github.com/zhayujie/CowAgent | Repository identity reachable; default branch master. |
 | Khoj | Khoj AI | Agent runtime | https://github.com/khoj-ai/khoj | https://github.com/khoj-ai/khoj | https://github.com/khoj-ai/khoj | Repository identity reachable; default branch master. |
-| Eliza | ElizaOS | Agent runtime | https://github.com/elizaOS/eliza | https://github.com/elizaOS/eliza | https://github.com/elizaOS/eliza | Repository identity reachable; default branch vibestack. |
+| Eliza | ElizaOS | Agent runtime | https://github.com/elizaOS/eliza | https://github.com/elizaOS/eliza | https://github.com/elizaOS/eliza | Repository identity reachable; default branch develop. |
 | Agent Zero | Agent0ai | Agent runtime | https://github.com/agent0ai/agent-zero | https://github.com/agent0ai/agent-zero | https://github.com/agent0ai/agent-zero | Repository identity reachable; default branch main. |
 | OpenHarness (HKUDS) | HKUDS | Agent runtime | https://github.com/HKUDS/OpenHarness | https://github.com/HKUDS/OpenHarness | https://github.com/HKUDS/OpenHarness | Repository identity reachable; default branch main. |
 | AIlice | Myshell AI | Agent runtime | https://github.com/myshell-ai/AIlice | https://github.com/myshell-ai/AIlice | https://github.com/myshell-ai/AIlice | Repository identity reachable; default branch master. |
@@ -787,3 +792,7 @@ Mode: network dry run
 | Mini Harness | phuryn | Agent orchestration | https://github.com/phuryn/mini-harness | https://github.com/phuryn/mini-harness | https://github.com/phuryn/mini-harness | Repository identity reachable; default branch main. |
 | Airlock | lemonadesaltbagel | Safety controls | https://github.com/lemonadesaltbagel/airlock | https://github.com/lemonadesaltbagel/airlock | https://github.com/lemonadesaltbagel/airlock | Repository identity reachable; default branch main. |
 | g-harness-evals | Garry Tan | Evaluation | https://github.com/garrytan/g-harness-evals | https://github.com/garrytan/g-harness-evals | https://github.com/garrytan/g-harness-evals | Repository identity reachable; default branch main. |
+| Kangentic | Kangentic | Agent orchestration | https://kangentic.com/ | https://github.com/Kangentic/kangentic | https://github.com/Kangentic/kangentic | Repository identity reachable; default branch main. |
+| Agent Loop | yusugomori | Agent orchestration | https://agent-loop.dev/ | https://github.com/yusugomori/agent-loop | https://github.com/yusugomori/agent-loop | Repository identity reachable; default branch main. |
+| bailout | storozhenko98 | Tool use | https://bailout.dev/ | https://github.com/storozhenko98/bailout | https://github.com/storozhenko98/bailout | Repository identity reachable; default branch main. |
+| Lancer Harness | raylee-ai | Agent orchestration | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | Repository identity reachable; default branch main. |
