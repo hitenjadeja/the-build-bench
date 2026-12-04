@@ -1,0 +1,202 @@
+[
+  {
+    "name": "terramind",
+    "version": "0.2.207",
+    "description": "Terramind AI coding agent CLI",
+    "links": {
+      "homepage": "https://terramind.com",
+      "repository": "git+https://github.com/terramind-io/ide.git",
+      "bugs": "https://github.com/terramind-io/ide/issues",
+      "npm": "https://www.npmjs.com/package/terramind"
+    }
+  },
+  {
+    "name": "dimcode",
+    "version": "0.5.36",
+    "description": "AI coding agent CLI and terminal coding assistant with an interactive TUI (beta channel)",
+    "links": {
+      "npm": "https://www.npmjs.com/package/dimcode"
+    }
+  },
+  {
+    "name": "kovence-cli",
+    "version": "2.0.0",
+    "description": "Kovence CLI \u2014 Fast zero-dependency multi-step AI coding-agent CLI harness",
+    "links": {
+      "homepage": "https://kovence-cli.kovence.com",
+      "repository": "git+https://github.com/MillatSakib/kovence-cli.git",
+      "bugs": "https://github.com/MillatSakib/kovence-cli/issues",
+      "npm": "https://www.npmjs.com/package/kovence-cli"
+    }
+  },
+  {
+    "name": "@closedsi/closiro",
+    "version": "2.56.0",
+    "description": "Closiro (formerly Snailer) AI coding agent CLI. Installs the native binary from GitHub Releases.",
+    "links": {
+      "homepage": "https://github.com/closedsi-engineering/closiro-agent#readme",
+      "repository": "git+https://github.com/closedsi-engineering/closiro-agent.git",
+      "bugs": "https://github.com/closedsi-engineering/closiro-agent/issues",
+      "npm": "https://www.npmjs.com/package/@closedsi/closiro"
+    }
+  },
+  {
+    "name": "swifton-cli",
+    "version": "0.1.2",
+    "description": "Swifton \u2014 terminal-first AI coding agent (CLI + daemon)",
+    "links": {
+      "npm": "https://www.npmjs.com/package/swifton-cli"
+    }
+  },
+  {
+    "name": "@orbit-build/cli",
+    "version": "3.4.0",
+    "description": "Local-first AI coding agent CLI, TUI, Web UI, diagnostics, and LSP runtime",
+    "links": {
+      "homepage": "https://github.com/Hephaestus-DevKit/Orbit#readme",
+      "repository": "git+https://github.com/Hephaestus-DevKit/Orbit.git",
+      "bugs": "https://github.com/Hephaestus-DevKit/Orbit/issues",
+      "npm": "https://www.npmjs.com/package/@orbit-build/cli"
+    }
+  },
+  {
+    "name": "@puzzmo/agent-cli-detect",
+    "version": "0.0.15",
+    "description": "Detect installed AI coding agent CLI tools across all platforms",
+    "links": {
+      "homepage": "https://github.com/puzzmo-com/oss#readme",
+      "repository": "git+https://github.com/puzzmo-com/oss.git",
+      "bugs": "https://github.com/puzzmo-com/oss/issues",
+      "npm": "https://www.npmjs.com/package/@puzzmo/agent-cli-detect"
+    }
+  },
+  {
+    "name": "nate-code",
+    "version": "1.0.3",
+    "description": "Nate Code - Autonomous AI Coding Agent CLI",
+    "links": {
+      "npm": "https://www.npmjs.com/package/nate-code"
+    }
+  },
+  {
+    "name": "@letrquan/book",
+    "version": "0.4.0-beta.3",
+    "description": "AI coding agent CLI with rich TUI",
+    "links": {
+      "homepage": "https://github.com/letrquan/book#readme",
+      "repository": "git+https://github.com/letrquan/book.git",
+      "bugs": "https://github.com/letrquan/book/issues",
+      "npm": "https://www.npmjs.com/package/@letrquan/book"
+    }
+  },
+  {
+    "name": "@paean-ai/zero-cli",
+    "version": "0.12.13",
+    "description": "Zero - AI coding agent CLI for Anthropic-protocol LLM APIs (Google Gemini, Zhipu GLM, Alibaba Qwen, DeepSeek, Paean, and more)",
+    "links": {
+      "homepage": "https://github.com/a8e-ai/zero-cli#readme",
+      "repository": "git+https://github.com/a8e-ai/zero-cli.git",
+      "bugs": "https://github.com/a8e-ai/zero-cli/issues",
+      "npm": "https://www.npmjs.com/package/@paean-ai/zero-cli"
+    }
+  },
+  {
+    "name": "xyteeecode",
+    "version": "1.0.32",
+    "description": "xyteeecode - AI coding agent CLI",
+    "links": {
+      "homepage": "https://xyteee.com",
+      "npm": "https://www.npmjs.com/package/xyteeecode"
+    }
+  },
+  {
+    "name": "clew-code",
+    "version": "0.11.0",
+    "description": "ClewCode \u00e2\u20ac\u201d multi-provider AI coding agent CLI",
+    "links": {
+      "homepage": "https://github.com/ClewCode/ClewCode#readme",
+      "repository": "git+https://github.com/ClewCode/ClewCode.git",
+      "bugs": "https://github.com/ClewCode/ClewCode/issues",
+      "npm": "https://www.npmjs.com/package/clew-code"
+    }
+  },
+  {
+    "name": "agent-link-mcp",
+    "version": "0.5.3",
+    "description": "MCP server for bidirectional AI agent collaboration \u2014 spawn and communicate with any AI coding agent CLI",
+    "links": {
+      "homepage": "https://github.com/mikusnuz/agent-link-mcp#readme",
+      "repository": "git+https://github.com/mikusnuz/agent-link-mcp.git",
+      "bugs": "https://github.com/mikusnuz/agent-link-mcp/issues",
+      "npm": "https://www.npmjs.com/package/agent-link-mcp"
+    }
+  },
+  {
+    "name": "@rind-ai/cli",
+    "version": "0.11.0",
+    "description": "Rind AI coding agent CLI, web UI, messaging gateway, and TypeScript runtime",
+    "links": {
+      "homepage": "https://github.com/Azzurroooo/rind#readme",
+      "repository": "git+https://github.com/Azzurroooo/rind.git",
+      "bugs": "https://github.com/Azzurroooo/rind/issues",
+      "npm": "https://www.npmjs.com/package/@rind-ai/cli"
+    }
+  },
+  {
+    "name": "@koda-tools/koda",
+    "version": "1.1.0",
+    "description": "A secure TypeScript AI coding agent CLI and SDK",
+    "links": {
+      "npm": "https://www.npmjs.com/package/@koda-tools/koda"
+    }
+  },
+  {
+    "name": "dimagent",
+    "version": "0.5.35",
+    "description": "AI coding agent CLI and terminal coding assistant with an interactive TUI (beta channel)",
+    "links": {
+      "npm": "https://www.npmjs.com/package/dimagent"
+    }
+  },
+  {
+    "name": "codrix",
+    "version": "0.1.21",
+    "description": "AI coding agent CLI",
+    "links": {
+      "npm": "https://www.npmjs.com/package/codrix"
+    }
+  },
+  {
+    "name": "@byteask/cli",
+    "version": "0.2.2",
+    "description": "ByteAsk - AI coding agent CLI for your terminal. Run `npx @byteask/cli` or `npm i -g @byteask/cli`.",
+    "links": {
+      "homepage": "https://code.byteask.ai",
+      "repository": "git+https://github.com/ByteAsk/byteask-gateway.git",
+      "bugs": "https://github.com/ByteAsk/byteask-gateway/issues",
+      "npm": "https://www.npmjs.com/package/@byteask/cli"
+    }
+  },
+  {
+    "name": "@fermions-asi-corp/saige",
+    "version": "0.2.0",
+    "description": "SAiGE AI coding agent CLI - thin client for saige-agent-api",
+    "links": {
+      "homepage": "https://saige.dev",
+      "repository": "git+https://github.com/Fermions-ASI/saige.git",
+      "bugs": "https://github.com/Fermions-ASI/saige/issues",
+      "npm": "https://www.npmjs.com/package/@fermions-asi-corp/saige"
+    }
+  },
+  {
+    "name": "@pawbxj/arena-cli",
+    "version": "1.0.0-Beta",
+    "description": "A powerful AI coding agent CLI that works directly inside local repositories.",
+    "links": {
+      "homepage": "https://github.com/k1ruuuu/arena-cli#readme",
+      "repository": "git+https://github.com/k1ruuuu/arena-cli.git",
+      "bugs": "https://github.com/k1ruuuu/arena-cli/issues",
+      "npm": "https://www.npmjs.com/package/@pawbxj/arena-cli"
+    }
+  }
+]

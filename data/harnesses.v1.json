@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-12-04",
   "sources": [
     {
       "name": "best-of-Agent-Harnesses",
@@ -13896,6 +13896,71 @@
       "provenance": "independent-discovery",
       "discoveredDate": "2026-11-27",
       "lastVerifiedDate": "2026-11-27"
+    },
+    {
+      "id": "microsoft-freehand",
+      "name": "Freehand",
+      "company": "Microsoft",
+      "description": "An alpha agent harness that gives the model a short runtime description, a Bash tool, and control over its context. Shell commands run with the invoking user’s permissions.",
+      "capabilities": [
+        "Tool use",
+        "Context management"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": "MIT",
+      "availability": "open-source",
+      "officialUrl": "https://github.com/microsoft/FreeHand",
+      "repositoryUrl": "https://github.com/microsoft/FreeHand",
+      "monogram": "FH",
+      "tags": [
+        "agent harness",
+        "shell",
+        "research prototype"
+      ],
+      "sourceKind": "repository",
+      "sourceUrls": [
+        "https://github.com/microsoft/FreeHand",
+        "https://github.com/microsoft/FreeHand/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-04",
+      "lastVerifiedDate": "2026-12-04"
+    },
+    {
+      "id": "fuzzykuji-openprogram",
+      "name": "OpenProgram",
+      "company": "FuzzyKuji",
+      "description": "A Python agent harness and desktop workspace. Agents are Python classes with programmable control flow, tools, retries, and graph-based context for sub-agents.",
+      "capabilities": [
+        "Agent orchestration",
+        "Tool use",
+        "Context management"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": "AGPL-3.0",
+      "availability": "open-source",
+      "officialUrl": "https://github.com/FuzzyKuji/OpenProgram",
+      "repositoryUrl": "https://github.com/FuzzyKuji/OpenProgram",
+      "monogram": "OP",
+      "tags": [
+        "agent harness",
+        "desktop",
+        "multi-agent"
+      ],
+      "sourceKind": "repository",
+      "sourceUrls": [
+        "https://github.com/FuzzyKuji/OpenProgram",
+        "https://github.com/FuzzyKuji/OpenProgram/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-04",
+      "lastVerifiedDate": "2026-12-04"
     }
   ]
 }

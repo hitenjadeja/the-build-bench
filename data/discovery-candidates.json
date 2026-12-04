@@ -1741,5 +1741,33 @@
     "discoveredAt": "2026-11-27",
     "signalUrl": "https://www.npmjs.com/package/@southwise/context-layer",
     "reason": "The npm page describes cross-service context negotiation for coding agents, but the canonical repository, implementation, and license need independent primary-source review."
+  },
+  {
+    "name": "MOSS-ZETA",
+    "url": "https://github.com/OpenMOSS/MOSS-ZETA",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/OpenMOSS/MOSS-ZETA",
+    "reason": "Official game-agent runtime repository verified, but the repository license endpoint returned HTTP 404. Confirm code and model rights before promotion."
+  },
+  {
+    "name": "borg",
+    "url": "https://github.com/joydle/borg",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/joydle/borg",
+    "reason": "Repository metadata describes a supervised Rust agent runtime. Verify implementation, publisher provenance, and license before promotion."
+  },
+  {
+    "name": "vigent",
+    "url": "https://github.com/farming-labs/vigent",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/farming-labs/vigent",
+    "reason": "Repository metadata describes worktree-backed orchestration for coding agents. Verify implementation, identity, and license before promotion."
+  },
+  {
+    "name": "pulsar",
+    "url": "https://github.com/yocontra/pulsar",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/yocontra/pulsar",
+    "reason": "Repository metadata describes cross-harness coordination. Verify released implementation, identity, and license before promotion."
   }
 ]
