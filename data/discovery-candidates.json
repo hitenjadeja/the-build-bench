@@ -1769,5 +1769,26 @@
     "discoveredAt": "2026-12-04",
     "signalUrl": "https://github.com/yocontra/pulsar",
     "reason": "Repository metadata describes cross-harness coordination. Verify released implementation, identity, and license before promotion."
+  },
+  {
+    "name": "agent-swarm",
+    "url": "https://github.com/desplega-ai/agent-swarm",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/desplega-ai/agent-swarm",
+    "reason": "Authenticated deterministic scan identified a plausible agent infrastructure project. Confirm implementation scope, repository license and product provenance before promotion."
+  },
+  {
+    "name": "Octomind",
+    "url": "https://github.com/Muvon/octomind",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/Muvon/octomind",
+    "reason": "Authenticated deterministic scan identified a plausible agent infrastructure project. Confirm implementation scope, repository license and product provenance before promotion."
+  },
+  {
+    "name": "Multica",
+    "url": "https://github.com/multica-ai/multica",
+    "discoveredAt": "2026-12-04",
+    "signalUrl": "https://github.com/multica-ai/multica",
+    "reason": "Authenticated deterministic scan identified a plausible agent infrastructure project. Confirm implementation scope, repository license and product provenance before promotion."
   }
 ]
