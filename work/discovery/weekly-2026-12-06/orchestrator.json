@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-06T16:04:01Z",
+    "description": "Executive GitHub Profile & Architecture Portfolio - Virendra Kumar",
+    "fullName": "virendra-kumar-devsecops/virendra-kumar-devsecops",
+    "license": null,
+    "updatedAt": "2026-12-06T16:04:04Z",
+    "url": "https://github.com/virendra-kumar-devsecops/virendra-kumar-devsecops"
+  },
+  {
+    "createdAt": "2026-12-01T02:53:51Z",
+    "description": "VagaPilot is an ai assistant for jobs application",
+    "fullName": "cybercris/VagaPilot",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:48:01Z",
+    "url": "https://github.com/cybercris/VagaPilot"
+  },
+  {
+    "createdAt": "2026-12-06T01:53:29Z",
+    "description": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated general-purpose chat on weak machines.",
+    "fullName": "MT25MB/Weightless",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T02:17:39Z",
+    "url": "https://github.com/MT25MB/Weightless"
+  },
+  {
+    "createdAt": "2026-11-29T20:28:27Z",
+    "description": null,
+    "fullName": "bendeguz06/mitty",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:58:23Z",
+    "url": "https://github.com/bendeguz06/mitty"
+  },
+  {
+    "createdAt": "2026-11-11T15:12:32Z",
+    "description": "IT ToolBox",
+    "fullName": "dasehe/ittoolbox",
+    "license": null,
+    "updatedAt": "2026-12-03T00:53:37Z",
+    "url": "https://github.com/dasehe/ittoolbox"
+  },
+  {
+    "createdAt": "2026-11-18T12:54:08Z",
+    "description": "Tool to convert videos with audio layer into text transcription",
+    "fullName": "gotoo77/gotoo_vid2txt",
+    "license": "MIT",
+    "updatedAt": "2026-11-18T13:24:52Z",
+    "url": "https://github.com/gotoo77/gotoo_vid2txt"
+  },
+  {
+    "createdAt": "2026-12-06T14:35:20Z",
+    "description": "Employee Perks Market Place",
+    "fullName": "pradhanprakash/PerkSpot",
+    "license": null,
+    "updatedAt": "2026-12-06T14:48:45Z",
+    "url": "https://github.com/pradhanprakash/PerkSpot"
+  },
+  {
+    "createdAt": "2026-11-07T11:08:20Z",
+    "description": "StepSequencer ",
+    "fullName": "ngoubier/StepSeq",
+    "license": null,
+    "updatedAt": "2026-11-11T23:24:00Z",
+    "url": "https://github.com/ngoubier/StepSeq"
+  },
+  {
+    "createdAt": "2026-12-06T13:47:27Z",
+    "description": null,
+    "fullName": "mayankb2103/toy-llm",
+    "license": null,
+    "updatedAt": "2026-12-06T14:57:41Z",
+    "url": "https://github.com/mayankb2103/toy-llm"
+  },
+  {
+    "createdAt": "2026-11-17T16:47:27Z",
+    "description": "VisionClaw: an NVDA add-on that carries out plain-language requests fully offline with two small local Qwen models (vision and coder) and a SmallClaw-style agent core. Fork of VisionMate.",
+    "fullName": "joshknnd1982/visionclaw",
+    "license": "GPL-2.0",
+    "updatedAt": "2026-11-30T01:28:00Z",
+    "url": "https://github.com/joshknnd1982/visionclaw"
+  },
+  {
+    "createdAt": "2026-12-05T19:46:04Z",
+    "description": "Research and engineering portfolio with automatically updated GitHub, ORCID and Hugging Face data.",
+    "fullName": "Xalzeroph/Xalzeroph",
+    "license": null,
+    "updatedAt": "2026-12-05T19:50:54Z",
+    "url": "https://github.com/Xalzeroph/Xalzeroph"
+  },
+  {
+    "createdAt": "2026-11-24T18:12:31Z",
+    "description": "Cross-platform real-time XRP Ledger Command Center, 3D consensus visualizer, token/AMM explorer, and self-hosted rippled/Clio Node Ops console",
+    "fullName": "petebiggam357/xrpl-command-center",
+    "license": "MIT",
+    "updatedAt": "2026-11-25T19:20:32Z",
+    "url": "https://github.com/petebiggam357/xrpl-command-center"
+  },
+  {
+    "createdAt": "2026-12-06T16:03:13Z",
+    "description": null,
+    "fullName": "AndyW98/meeplemesh",
+    "license": null,
+    "updatedAt": "2026-12-06T16:03:15Z",
+    "url": "https://github.com/AndyW98/meeplemesh"
+  },
+  {
+    "createdAt": "2026-12-06T15:41:58Z",
+    "description": "Army of 5 Claude Code SDLC agents: MAANG-level PM, 30-year full-stack + AI developer (LLM, RAG, agents, evals, fine-tuning), QA/SDET, DevOps CI/CD, pentester + continuous monitoring, with human approval gates",
+    "fullName": "tusshaarpd/sdlc-agent-army",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:02:35Z",
+    "url": "https://github.com/tusshaarpd/sdlc-agent-army"
+  },
+  {
+    "createdAt": "2026-11-08T18:45:06Z",
+    "description": null,
+    "fullName": "Dasthanos/Scripting_secure_project",
+    "license": "MIT",
+    "updatedAt": "2026-11-08T20:01:19Z",
+    "url": "https://github.com/Dasthanos/Scripting_secure_project"
+  },
+  {
+    "createdAt": "2026-12-06T12:36:54Z",
+    "description": "Equal, multi-turn cross-model research dialogue between Gemini and local official OpenAI Codex inside Antigravity Desktop (PreInvocation zero-paraphrase routing + 3-tier memory + streaming KaTeX MCP App).",
+    "fullName": "WANG-SUI/antigravity-codex-dialogue",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T12:43:36Z",
+    "url": "https://github.com/WANG-SUI/antigravity-codex-dialogue"
+  },
+  {
+    "createdAt": "2026-11-15T11:02:12Z",
+    "description": "Turn Debian, MX Linux & Ubuntu into an ultra-fast, zero-telemetry development workstation with local LLMs (llama.cpp, LibreChat), private git forge (Forgejo), PySide6 GUI manager, and CLI powertools. 100% open source & offline-first.",
+    "fullName": "EG1DOTIN/Debian-Dev-Suite",
+    "license": null,
+    "updatedAt": "2026-12-02T14:25:32Z",
+    "url": "https://github.com/EG1DOTIN/Debian-Dev-Suite"
+  },
+  {
+    "createdAt": "2026-12-05T17:35:39Z",
+    "description": "Educational visual full-stack playground for database design, indexing, querying, block-based business logic, auto-generated form UIs, and agent tool calls.",
+    "fullName": "mp-lb/cutaway",
+    "license": null,
+    "updatedAt": "2026-12-05T17:49:05Z",
+    "url": "https://github.com/mp-lb/cutaway"
+  },
+  {
+    "createdAt": "2026-12-04T02:58:09Z",
+    "description": null,
+    "fullName": "phantanquoc/koola_stu",
+    "license": null,
+    "updatedAt": "2026-12-04T03:02:25Z",
+    "url": "https://github.com/phantanquoc/koola_stu"
+  },
+  {
+    "createdAt": "2026-12-06T08:47:31Z",
+    "description": "Multi-projects, worktrees, multi-provider management with common rules, memory optimize and context switching across ecosystems",
+    "fullName": "nguyencanhtrung/llmyard",
+    "license": null,
+    "updatedAt": "2026-12-06T08:47:33Z",
+    "url": "https://github.com/nguyencanhtrung/llmyard"
+  },
+  {
+    "createdAt": "2026-11-25T08:58:40Z",
+    "description": null,
+    "fullName": "r0w4n/central-ai-workflow",
+    "license": null,
+    "updatedAt": "2026-11-25T19:31:04Z",
+    "url": "https://github.com/r0w4n/central-ai-workflow"
+  },
+  {
+    "createdAt": "2026-12-06T15:57:30Z",
+    "description": "Simple lab testing",
+    "fullName": "defunctec/crown-dev-lab",
+    "license": null,
+    "updatedAt": "2026-12-06T15:57:32Z",
+    "url": "https://github.com/defunctec/crown-dev-lab"
+  },
+  {
+    "createdAt": "2026-12-05T14:05:06Z",
+    "description": "An autonomous system that understands software repositories and generates, implements, tests, validates and packages realistic feature-development tasks.",
+    "fullName": "singhsrijan46/GENIX",
+    "license": null,
+    "updatedAt": "2026-12-05T14:39:15Z",
+    "url": "https://github.com/singhsrijan46/GENIX"
+  },
+  {
+    "createdAt": "2026-12-06T15:38:54Z",
+    "description": null,
+    "fullName": "aravinthsenthil23/TNPSC---Academy",
+    "license": null,
+    "updatedAt": "2026-12-06T16:08:58Z",
+    "url": "https://github.com/aravinthsenthil23/TNPSC---Academy"
+  },
+  {
+    "createdAt": "2026-12-06T11:44:10Z",
+    "description": "One Pi package for coding agents in herdr-core (hc) terminals and the Herdr app",
+    "fullName": "offline-ant/phi",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T11:44:22Z",
+    "url": "https://github.com/offline-ant/phi"
+  },
+  {
+    "createdAt": "2026-11-27T05:38:12Z",
+    "description": null,
+    "fullName": "tanchinqian/CAT304-laluan.ai",
+    "license": null,
+    "updatedAt": "2026-11-29T16:59:07Z",
+    "url": "https://github.com/tanchinqian/CAT304-laluan.ai"
+  },
+  {
+    "createdAt": "2026-11-18T21:49:15Z",
+    "description": "Local-first code review and assurance CLI with MCP: local AI, Codex/Gemini/Claude Code CLIs, or API keys.",
+    "fullName": "klarlabs-studio/vee",
+    "license": "MIT",
+    "updatedAt": "2026-11-18T21:49:28Z",
+    "url": "https://github.com/klarlabs-studio/vee"
+  },
+  {
+    "createdAt": "2026-12-06T10:30:28Z",
+    "description": "Reproducible Harbor v0.25 coding-task factory for pallets/click (v8.5.1) — Innodata AI Hackathon Track 1",
+    "fullName": "Chetan0246/HarborForge",
+    "license": null,
+    "updatedAt": "2026-12-06T11:48:40Z",
+    "url": "https://github.com/Chetan0246/HarborForge"
+  },
+  {
+    "createdAt": "2026-12-06T09:35:21Z",
+    "description": null,
+    "fullName": "pkshettypy/pkshettypy",
+    "license": null,
+    "updatedAt": "2026-12-06T09:35:24Z",
+    "url": "https://github.com/pkshettypy/pkshettypy"
+  },
+  {
+    "createdAt": "2026-12-02T01:40:43Z",
+    "description": "Engineering guardrails that keep AI coding agents disciplined: specialist skill enforcement, an intent-first quality bar, independent code reviews, and test parity.",
+    "fullName": "mitchell-abbott/stewardkit",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T22:58:06Z",
+    "url": "https://github.com/mitchell-abbott/stewardkit"
+  },
+  {
+    "createdAt": "2026-11-25T18:05:55Z",
+    "description": "An MCP java application for learning a new language with the help of AI.",
+    "fullName": "baharehfakhriyeh/language-mate",
+    "license": null,
+    "updatedAt": "2026-11-26T17:06:08Z",
+    "url": "https://github.com/baharehfakhriyeh/language-mate"
+  },
+  {
+    "createdAt": "2026-11-16T14:47:50Z",
+    "description": null,
+    "fullName": "MatiasLimina/mstack",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:07:00Z",
+    "url": "https://github.com/MatiasLimina/mstack"
+  },
+  {
+    "createdAt": "2026-12-06T10:38:11Z",
+    "description": "Local-First Multi-Agent Control Plane — 3-state MCP governance, file-lock + CAS drift guard, and isolated human sign-off",
+    "fullName": "chensitrone/dcos",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:28:50Z",
+    "url": "https://github.com/chensitrone/dcos"
+  },
+  {
+    "createdAt": "2026-12-05T13:53:23Z",
+    "description": "ESG sustainability intelligence platform",
+    "fullName": "SIVAPRIYA-3065/esg-platform",
+    "license": null,
+    "updatedAt": "2026-12-05T13:54:42Z",
+    "url": "https://github.com/SIVAPRIYA-3065/esg-platform"
+  },
+  {
+    "createdAt": "2026-12-06T08:30:34Z",
+    "description": "Visual DAG multi-agent coding & debate workbench orchestrating 17 local AI coding CLIs and APIs",
+    "fullName": "NeoHotaru/mutucode",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T08:31:14Z",
+    "url": "https://github.com/NeoHotaru/mutucode"
+  },
+  {
+    "createdAt": "2026-12-05T09:30:32Z",
+    "description": null,
+    "fullName": "titin-c/alpie",
+    "license": null,
+    "updatedAt": "2026-12-05T09:30:34Z",
+    "url": "https://github.com/titin-c/alpie"
+  },
+  {
+    "createdAt": "2026-12-04T18:00:30Z",
+    "description": null,
+    "fullName": "ponram06/Omerta",
+    "license": null,
+    "updatedAt": "2026-12-04T18:17:57Z",
+    "url": "https://github.com/ponram06/Omerta"
+  },
+  {
+    "createdAt": "2026-11-23T12:02:00Z",
+    "description": null,
+    "fullName": "DoomWizard667/faceless-studio",
+    "license": null,
+    "updatedAt": "2026-11-23T12:14:55Z",
+    "url": "https://github.com/DoomWizard667/faceless-studio"
+  },
+  {
+    "createdAt": "2026-11-13T00:42:23Z",
+    "description": "Newly registered domains updated every 15 minutes across 1,400+ TLDs, AI-native, with multiple ways to access including the API and downloads.",
+    "fullName": "ABTdomain/newly-registered-domains",
+    "license": null,
+    "updatedAt": "2026-12-01T14:17:32Z",
+    "url": "https://github.com/ABTdomain/newly-registered-domains"
+  },
+  {
+    "createdAt": "2026-11-28T16:58:23Z",
+    "description": "ABU TAHER - ASHES KING 👑 Banned in November, Back in December! RISE FROM ASHES | BUILD THE REAL OS-AI I am not a user. I am the OS!Truth First",
+    "fullName": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-06T15:21:38Z",
+    "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS"
+  },
+  {
+    "createdAt": "2026-11-22T18:28:19Z",
+    "description": null,
+    "fullName": "SundarReddy11/TripMate-Project",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:07:24Z",
+    "url": "https://github.com/SundarReddy11/TripMate-Project"
+  },
+  {
+    "createdAt": "2026-12-06T16:07:08Z",
+    "description": null,
+    "fullName": "muralikrishnavayalapalli/muralikrishnavayalapalli",
+    "license": null,
+    "updatedAt": "2026-12-06T16:07:17Z",
+    "url": "https://github.com/muralikrishnavayalapalli/muralikrishnavayalapalli"
+  },
+  {
+    "createdAt": "2026-12-06T14:59:38Z",
+    "description": "Sentinel - AI-native on-call and incident response platform. Deterministic paging, probabilistic reasoning.",
+    "fullName": "agentbantu-wq/sentinel",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T15:10:46Z",
+    "url": "https://github.com/agentbantu-wq/sentinel"
+  },
+  {
+    "createdAt": "2026-12-06T15:52:53Z",
+    "description": "Run Cognix cloud agents on your own infrastructure with full orchestration and observability.",
+    "fullName": "nrelab/cognix-agent-worker",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:08:47Z",
+    "url": "https://github.com/nrelab/cognix-agent-worker"
+  },
+  {
+    "createdAt": "2026-12-06T15:49:20Z",
+    "description": "Cross-platform (Windows/macOS/Linux) Multi-Model AI Coding Squad Orchestrator (Opus 5.5 + GLM 5.4 + Gemini 4 + Hindsight)",
+    "fullName": "ekintkara/claude-squad",
+    "license": null,
+    "updatedAt": "2026-12-06T16:00:30Z",
+    "url": "https://github.com/ekintkara/claude-squad"
+  },
+  {
+    "createdAt": "2026-11-13T15:43:25Z",
+    "description": "One local brain for every AI coding harness: Rust + SQLite session memory, tickets and L2 code cache.",
+    "fullName": "myelum/engram",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T08:58:29Z",
+    "url": "https://github.com/myelum/engram"
+  },
+  {
+    "createdAt": "2026-12-06T14:47:22Z",
+    "description": null,
+    "fullName": "antonve/design-lexicon",
+    "license": null,
+    "updatedAt": "2026-12-06T16:07:00Z",
+    "url": "https://github.com/antonve/design-lexicon"
+  },
+  {
+    "createdAt": "2026-11-06T14:22:58Z",
+    "description": null,
+    "fullName": "Daniel-debug-boop/AS",
+    "license": null,
+    "updatedAt": "2026-12-05T14:18:05Z",
+    "url": "https://github.com/Daniel-debug-boop/AS"
+  },
+  {
+    "createdAt": "2026-11-24T11:42:13Z",
+    "description": "Open-source cybersecurity research platform uniting all public Medium+ CVEs & writeups, BaaRai/ARTEX, dual-transport MCP servers, and universal agent skills.",
+    "fullName": "blah-blah-cell/artex-nexus",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-05T21:54:40Z",
+    "url": "https://github.com/blah-blah-cell/artex-nexus"
+  },
+  {
+    "createdAt": "2026-12-06T04:13:21Z",
+    "description": "Profile — live telemetry from flightdeck",
+    "fullName": "cmc-hive/cmc-hive",
+    "license": null,
+    "updatedAt": "2026-12-06T04:35:49Z",
+    "url": "https://github.com/cmc-hive/cmc-hive"
+  }
+]

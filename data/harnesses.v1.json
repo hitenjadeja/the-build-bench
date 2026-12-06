@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-06",
   "sources": [
     {
       "name": "best-of-Agent-Harnesses",
@@ -13961,6 +13961,143 @@
       "provenance": "independent-discovery",
       "discoveredDate": "2026-12-04",
       "lastVerifiedDate": "2026-12-04"
+    },
+    {
+      "id": "codorq-codorq",
+      "name": "Codorq",
+      "company": "Codorq",
+      "description": "A local-first runtime that coordinates teams of coding agents. A lead agent breaks a goal into a shared task graph, routes work to Codex, Claude Code or Antigravity by role, keeps shared memory, and runs independent review and QA.",
+      "capabilities": [
+        "Agent orchestration",
+        "Multi-agent orchestration",
+        "Memory & state",
+        "Code review"
+      ],
+      "languages": [
+        "TypeScript / JavaScript"
+      ],
+      "license": "Apache-2.0",
+      "availability": "open-source",
+      "officialUrl": "https://codorq.dev",
+      "repositoryUrl": "https://github.com/codorq/codorq",
+      "monogram": "CQ",
+      "tags": [
+        "agent orchestrator",
+        "coding agents",
+        "multi-agent"
+      ],
+      "sourceKind": "repository and product site",
+      "sourceUrls": [
+        "https://github.com/codorq/codorq",
+        "https://github.com/codorq/codorq/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-06",
+      "lastVerifiedDate": "2026-12-06"
+    },
+    {
+      "id": "singhharsh1708-agenthead",
+      "name": "AgentHead",
+      "company": "Harsh Singh",
+      "description": "A local context layer for coding agents, shipped as a CLI and MCP server. It packs task context within a token budget, keeps omitted content recoverable, navigates code with a tree-sitter graph, shares project memory, and records verification.",
+      "capabilities": [
+        "Context management",
+        "Memory & state",
+        "MCP & extensions",
+        "Repository operations"
+      ],
+      "languages": [
+        "TypeScript / JavaScript"
+      ],
+      "license": "Apache-2.0",
+      "availability": "open-source",
+      "officialUrl": "https://singhharsh1708.github.io/agenthead/",
+      "repositoryUrl": "https://github.com/singhharsh1708/agenthead",
+      "monogram": "AH",
+      "tags": [
+        "context layer",
+        "mcp",
+        "coding agents"
+      ],
+      "sourceKind": "repository and documentation",
+      "sourceUrls": [
+        "https://github.com/singhharsh1708/agenthead",
+        "https://github.com/singhharsh1708/agenthead/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-06",
+      "lastVerifiedDate": "2026-12-06"
+    },
+    {
+      "id": "blivius-dispach",
+      "name": "Dispach",
+      "company": "Blivius",
+      "description": "An open-source, self-hosted agent backend that products call over HTTP. One API provides agents with memory, tools, schedules, channels and approvals on any OpenAI-compatible model or AWS Bedrock.",
+      "capabilities": [
+        "Agent runtime",
+        "Memory & state",
+        "Tool orchestration",
+        "Safety & approvals"
+      ],
+      "languages": [
+        "TypeScript / JavaScript"
+      ],
+      "license": "Apache-2.0",
+      "availability": "open-source",
+      "officialUrl": "https://dispach.blivius.com",
+      "repositoryUrl": "https://github.com/Blivius/dispach",
+      "monogram": "DI",
+      "tags": [
+        "agent runtime",
+        "self-hosted",
+        "http api"
+      ],
+      "sourceKind": "repository and product site",
+      "sourceUrls": [
+        "https://github.com/Blivius/dispach",
+        "https://github.com/Blivius/dispach/blob/development/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-06",
+      "lastVerifiedDate": "2026-12-06"
+    },
+    {
+      "id": "conchbase-conchbase",
+      "name": "Conchbase",
+      "company": "Conchbase",
+      "description": "A local-first runtime for a personal AI agent that owns the agent loop, model calls, tools, permissions, conversations, durable work and local state behind a versioned HTTP Runtime API for CLI, desktop and third-party clients.",
+      "capabilities": [
+        "Agent loop",
+        "Agent runtime",
+        "Tool orchestration",
+        "Safety & approvals",
+        "Persistent execution"
+      ],
+      "languages": [
+        "TypeScript / JavaScript"
+      ],
+      "license": "MIT",
+      "availability": "open-source",
+      "officialUrl": "https://github.com/2648782102/conchbase",
+      "repositoryUrl": "https://github.com/2648782102/conchbase",
+      "monogram": "CB",
+      "tags": [
+        "agent runtime",
+        "local-first",
+        "personal agent"
+      ],
+      "sourceKind": "repository",
+      "sourceUrls": [
+        "https://github.com/2648782102/conchbase",
+        "https://github.com/2648782102/conchbase/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-06",
+      "lastVerifiedDate": "2026-12-06"
     }
   ]
 }

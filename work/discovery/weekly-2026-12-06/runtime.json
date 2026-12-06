@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-02T19:58:54Z",
+    "description": "A runtime for coding agents: terminals that outlive you, and every agent turn a diff you can keep or undo",
+    "fullName": "odnudev/odnu",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T20:40:34Z",
+    "url": "https://github.com/odnudev/odnu"
+  },
+  {
+    "createdAt": "2026-12-06T10:57:38Z",
+    "description": "Optional reusable host-operation procedures and source contracts; no installed runtime or authority service",
+    "fullName": "agent-skills-exchange/agent-host-operations",
+    "license": "GPL-3.0",
+    "updatedAt": "2026-12-06T10:57:56Z",
+    "url": "https://github.com/agent-skills-exchange/agent-host-operations"
+  },
+  {
+    "createdAt": "2026-11-07T01:52:46Z",
+    "description": "Headless TypeScript agent runtime with A2A, scheduled jobs, skills, chat channels, and a plugin API",
+    "fullName": "HiveMagnus/Ardent",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T15:37:34Z",
+    "url": "https://github.com/HiveMagnus/Ardent"
+  },
+  {
+    "createdAt": "2026-11-27T05:24:29Z",
+    "description": "G4W (Generic Agent for WeChat) — Long-running personal AI assistant runtime with persistent memory, scheduled reminders, knowledge base ingestion, and vector retrieval",
+    "fullName": "zhyzx35607/generic-wechat-agent",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T14:35:15Z",
+    "url": "https://github.com/zhyzx35607/generic-wechat-agent"
+  },
+  {
+    "createdAt": "2026-12-06T16:04:29Z",
+    "description": "Claude Code plugin and agent skills for Tracepanel: connect your coding agent to what your app does at runtime",
+    "fullName": "tracepanel/agent-kit",
+    "license": null,
+    "updatedAt": "2026-12-06T16:04:31Z",
+    "url": "https://github.com/tracepanel/agent-kit"
+  },
+  {
+    "createdAt": "2026-12-03T23:55:14Z",
+    "description": "AI coding agent skill & zero-dependency 6-gate benchmark ledger enforcing Project-Manager task adherence, live runtime BEFORE/AFTER verification, and zero UI drift or regressions (MIT).",
+    "fullName": "wildwoodai/task-adherence",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T04:10:34Z",
+    "url": "https://github.com/wildwoodai/task-adherence"
+  },
+  {
+    "createdAt": "2026-12-04T16:15:23Z",
+    "description": "A Dart runtime for tool-using agents in Flutter apps.",
+    "fullName": "mylxsw/flutter-agent-harness",
+    "license": "MIT",
+    "updatedAt": "2026-12-04T16:50:26Z",
+    "url": "https://github.com/mylxsw/flutter-agent-harness"
+  },
+  {
+    "createdAt": "2026-11-23T08:49:47Z",
+    "description": "Native Android agent harness for DeepSeek — accessibility UI control, shell + Python, built-in browser, Office and media generation. No root, no Linux runtime, 76 MB.",
+    "fullName": "YSCTG/ArsNova-Agens",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-06T06:49:09Z",
+    "url": "https://github.com/YSCTG/ArsNova-Agens"
+  },
+  {
+    "createdAt": "2026-12-06T15:41:02Z",
+    "description": "IZ4 Foundation Stress Test Suite: do AI agents keep human intention under pressure, and does the runtime hold when they do not?",
+    "fullName": "nige123/stress.iz4.you",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T15:56:45Z",
+    "url": "https://github.com/nige123/stress.iz4.you"
+  },
+  {
+    "createdAt": "2026-12-06T10:08:33Z",
+    "description": "A Go runtime and SDKs for authorizing agent actions and verifying their outcomes.",
+    "fullName": "ponickkhan/olonghon",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T10:09:17Z",
+    "url": "https://github.com/ponickkhan/olonghon"
+  },
+  {
+    "createdAt": "2026-11-07T05:42:15Z",
+    "description": "A headless-capable personal agent runtime with a versioned API for CLI, desktop, and third-party clients.",
+    "fullName": "2648782102/conchbase",
+    "license": "MIT",
+    "updatedAt": "2026-11-12T16:42:54Z",
+    "url": "https://github.com/2648782102/conchbase"
+  },
+  {
+    "createdAt": "2026-11-21T14:31:16Z",
+    "description": "Agent 运行时装配层：把 goagent-kernel 的确定性机制装配成业务方可直接用的 runtime（Loop/Pipeline/存储/事件接线与默认口径）",
+    "fullName": "yi-nology/goagent-runtime",
+    "license": "MIT",
+    "updatedAt": "2026-11-28T18:46:04Z",
+    "url": "https://github.com/yi-nology/goagent-runtime"
+  },
+  {
+    "createdAt": "2026-12-06T11:22:08Z",
+    "description": "A local agent runtime for inspectable tool calls, resumable sessions, and human-approved workspace edits.",
+    "fullName": "jakelihua/kestrelframe",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:13:59Z",
+    "url": "https://github.com/jakelihua/kestrelframe"
+  },
+  {
+    "createdAt": "2026-12-06T15:19:45Z",
+    "description": "Automagik-native headless Rust coding, multimodal, and benchmark agent runtime",
+    "fullName": "automagik-si/alex",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T15:48:22Z",
+    "url": "https://github.com/automagik-si/alex"
+  },
+  {
+    "createdAt": "2026-12-06T14:46:23Z",
+    "description": "A freight tender agent that runs for days: it reads shipper tender workbooks, normalises thousands of lanes, sends rate requests to carriers and agents, chases and parses their replies, and builds a priced bid a person approves. Durable runtime, per-customer permissions, traces, and a gym of simulated carriers to score it",
+    "fullName": "manojrevenkar12-web/tender-agent-gym",
+    "license": null,
+    "updatedAt": "2026-12-06T15:24:16Z",
+    "url": "https://github.com/manojrevenkar12-web/tender-agent-gym"
+  },
+  {
+    "createdAt": "2026-12-03T18:11:05Z",
+    "description": "Autonomous coding-agent runtime and multi-session terminal UI, in Python",
+    "fullName": "jymchng/agt",
+    "license": "MIT",
+    "updatedAt": "2026-12-03T18:11:20Z",
+    "url": "https://github.com/jymchng/agt"
+  },
+  {
+    "createdAt": "2026-11-23T14:03:24Z",
+    "description": "Headless iOS app runtime for Linux, built for agents",
+    "fullName": "peryaudo/nashi",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-30T01:03:20Z",
+    "url": "https://github.com/peryaudo/nashi"
+  },
+  {
+    "createdAt": "2026-12-04T13:15:00Z",
+    "description": "Local read-only secrets broker for agent runtimes",
+    "fullName": "h-mascot/garak",
+    "license": "MIT",
+    "updatedAt": "2026-12-04T13:15:10Z",
+    "url": "https://github.com/h-mascot/garak"
+  },
+  {
+    "createdAt": "2026-11-28T12:55:32Z",
+    "description": "Provider-agnostic agents, declarative workflows and a hardened runtime for the OpenCode SDK",
+    "fullName": "atypica-uk/codename-foundry",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T08:47:04Z",
+    "url": "https://github.com/atypica-uk/codename-foundry"
+  },
+  {
+    "createdAt": "2026-11-23T10:33:34Z",
+    "description": "An open-source, self-hosted agent runtime your product calls over HTTP.",
+    "fullName": "Blivius/dispach",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T07:46:03Z",
+    "url": "https://github.com/Blivius/dispach"
+  },
+  {
+    "createdAt": "2026-12-05T11:32:51Z",
+    "description": "Native WinUI 3 multi-provider AI client for Windows with streaming chat, Agents, BYOK, Microsoft Entra authentication and optional local runtimes.",
+    "fullName": "Streaik/streaik-windows",
+    "license": null,
+    "updatedAt": "2026-12-06T13:25:38Z",
+    "url": "https://github.com/Streaik/streaik-windows"
+  },
+  {
+    "createdAt": "2026-11-11T16:12:51Z",
+    "description": "Published benchmark results for the coding agents, models and sandbox runtimes used by Hive Commons and Project Bluefin hives",
+    "fullName": "hivecommons/benchmarks",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-18T14:47:25Z",
+    "url": "https://github.com/hivecommons/benchmarks"
+  },
+  {
+    "createdAt": "2026-12-06T15:14:37Z",
+    "description": "Adaptive, verification-first agentic engineering plugin framework (Node.js ESM, zero runtime deps)",
+    "fullName": "BoyinGlasses/stackpowers",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:15:14Z",
+    "url": "https://github.com/BoyinGlasses/stackpowers"
+  },
+  {
+    "createdAt": "2026-11-21T09:27:53Z",
+    "description": "Governed runtime for AI agents: budget, egress, grants and leases checked per run, with signed, hash-chained receipts that verify offline.",
+    "fullName": "tectic-ai/reede",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T12:43:03Z",
+    "url": "https://github.com/tectic-ai/reede"
+  },
+  {
+    "createdAt": "2026-11-30T20:56:25Z",
+    "description": "One ADK agent deployed to Vertex AI Agent Engine, Cloud Run, and GKE (Agent Sandbox) -- companion repo for the Google Cloud Ambassadors article",
+    "fullName": "cjtireus/one-agent-three-runtimes",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-30T20:56:39Z",
+    "url": "https://github.com/cjtireus/one-agent-three-runtimes"
+  },
+  {
+    "createdAt": "2026-11-10T02:52:51Z",
+    "description": "PRAXO-CORE (praxocore) PowerShell implementation: embeddable AI agent framework over the shared C# runtime",
+    "fullName": "axisvela/praxo-core-powershell",
+    "license": "MIT",
+    "updatedAt": "2026-11-28T02:37:41Z",
+    "url": "https://github.com/axisvela/praxo-core-powershell"
+  },
+  {
+    "createdAt": "2026-12-06T14:49:36Z",
+    "description": "Win7 32-bit single-file AI Agent. One exe, zero runtime deps, embedded mbedTLS TLS stack.",
+    "fullName": "sqdqzy/agent7",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:49:54Z",
+    "url": "https://github.com/sqdqzy/agent7"
+  },
+  {
+    "createdAt": "2026-12-03T05:00:08Z",
+    "description": "DeepSeek Harness plugin that keeps your machine awake only while unattended work is still running — agent turns, background jobs, manual compaction — then releases automatically and plays a completion sound. macOS, Windows, Linux. Zero runtime dependencies, MIT.",
+    "fullName": "laraveladmin-cn/dsh-stay-awake",
+    "license": "MIT",
+    "updatedAt": "2026-12-03T06:20:21Z",
+    "url": "https://github.com/laraveladmin-cn/dsh-stay-awake"
+  },
+  {
+    "createdAt": "2026-12-06T14:09:37Z",
+    "description": "Durable multi-tenant Agent Runtime (MCP/Skills, memory, crash recovery, policy isolation) with a model × harness benchmark on real-repo mutation tasks",
+    "fullName": "Miasyster/agent-runtime-lab",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:10:12Z",
+    "url": "https://github.com/Miasyster/agent-runtime-lab"
+  },
+  {
+    "createdAt": "2026-11-13T15:51:54Z",
+    "description": null,
+    "fullName": "sindredg/agent-runtime",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-13T16:33:05Z",
+    "url": "https://github.com/sindredg/agent-runtime"
+  },
+  {
+    "createdAt": "2026-11-28T17:55:46Z",
+    "description": "Agentic Operations — org site: specs, runtime services, and persona entry points",
+    "fullName": "Agentic-Operation/Agentic-Operation.github.io",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-29T03:46:42Z",
+    "url": "https://github.com/Agentic-Operation/Agentic-Operation.github.io"
+  },
+  {
+    "createdAt": "2026-12-03T14:37:58Z",
+    "description": "Local-first collaboration runtime for coding agents, with shared tasks, persistent memory, code review, and QA.",
+    "fullName": "codorq/codorq",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-04T15:18:55Z",
+    "url": "https://github.com/codorq/codorq"
+  },
+  {
+    "createdAt": "2026-12-02T23:41:51Z",
+    "description": "Different Pi Agent: a Rust port of Pi, with an embedded QuickJS extension runtime",
+    "fullName": "jackoconner45/dpi",
+    "license": null,
+    "updatedAt": "2026-12-02T23:42:33Z",
+    "url": "https://github.com/jackoconner45/dpi"
+  },
+  {
+    "createdAt": "2026-12-03T04:11:31Z",
+    "description": "Desktop-first problem-to-delivery workbench with Plane, agent runtimes, evidence, REA, and GitHub connectors",
+    "fullName": "weitongxucc-dev/daily",
+    "license": null,
+    "updatedAt": "2026-12-04T10:01:01Z",
+    "url": "https://github.com/weitongxucc-dev/daily"
+  },
+  {
+    "createdAt": "2026-11-15T11:39:04Z",
+    "description": "有状态 SaaS 孪生沙箱：给 AI agent 用的可写、可重试、可回滚的 Stripe/Slack/GitHub… 11 twins / 281 routes / 80 tasks / 619 tests / zero runtime deps",
+    "fullName": "aidless/arga-clone",
+    "license": "MIT",
+    "updatedAt": "2026-11-21T20:35:33Z",
+    "url": "https://github.com/aidless/arga-clone"
+  },
+  {
+    "createdAt": "2026-11-08T12:26:39Z",
+    "description": "Comparing runtime authorization approaches for tool-using AI agents in a simulated order-management workflow. MSc thesis, University of Oulu.",
+    "fullName": "canngos/agentic-authority-lab",
+    "license": "MIT",
+    "updatedAt": "2026-11-27T11:39:40Z",
+    "url": "https://github.com/canngos/agentic-authority-lab"
+  },
+  {
+    "createdAt": "2026-11-30T09:28:16Z",
+    "description": "Headless, ACP-native, API-first resident agent runtime — product, architecture and API specification",
+    "fullName": "shark2202/acp-prod",
+    "license": null,
+    "updatedAt": "2026-12-06T09:05:32Z",
+    "url": "https://github.com/shark2202/acp-prod"
+  },
+  {
+    "createdAt": "2026-11-18T22:49:32Z",
+    "description": "Weirdnet agent runtime: agent loop with streaming and cancel, tool sources, tiered approval policy with per-site grants and Always allow, research budgets, traces with citation checks (Rust crate)",
+    "fullName": "WeirdBrains/weirdnet-agent",
+    "license": "BSD-3-Clause",
+    "updatedAt": "2026-11-18T22:49:41Z",
+    "url": "https://github.com/WeirdBrains/weirdnet-agent"
+  },
+  {
+    "createdAt": "2026-12-03T04:21:42Z",
+    "description": "Agent skill and CLI that ports Laravel PHP apps to a new Laravel runtime and proves nothing broke: audit, plan, codegen, item-by-item porting, route parity. Laravel Rust now, Laravel for Go planned.",
+    "fullName": "andre-arc/LaraKiln",
+    "license": "MIT",
+    "updatedAt": "2026-12-04T08:27:53Z",
+    "url": "https://github.com/andre-arc/LaraKiln"
+  },
+  {
+    "createdAt": "2026-11-08T11:37:07Z",
+    "description": "An AI coding and operations agent for your terminal, scripts and Rust applications. Use it on its own, or embed the same runtime in a host such as Hanafubuki.",
+    "fullName": "licyk/hanafubuki-agent",
+    "license": "GPL-3.0",
+    "updatedAt": "2026-11-21T05:47:01Z",
+    "url": "https://github.com/licyk/hanafubuki-agent"
+  },
+  {
+    "createdAt": "2026-12-01T12:40:48Z",
+    "description": "Building Reliable Agent Runtimes with Supervision, Durable State, and Message Passing.",
+    "fullName": "nenuadrian/agents-as-actors-book",
+    "license": "MIT",
+    "updatedAt": "2026-12-03T12:31:35Z",
+    "url": "https://github.com/nenuadrian/agents-as-actors-book"
+  },
+  {
+    "createdAt": "2026-11-23T20:31:00Z",
+    "description": "Benchmarks for coding with local LLMs on Apple Silicon: models, runtimes and agent harnesses, measured end to end",
+    "fullName": "yazmani/unified-theory",
+    "license": "MIT",
+    "updatedAt": "2026-11-26T18:27:09Z",
+    "url": "https://github.com/yazmani/unified-theory"
+  },
+  {
+    "createdAt": "2026-12-02T00:45:02Z",
+    "description": "Default-Off tool runtime and MCP server for AI agents: 62 deterministic tools, identical SDKs for TypeScript, Python and .NET.",
+    "fullName": "jmmana/WarToolsAI",
+    "license": "MIT",
+    "updatedAt": "2026-12-04T18:42:18Z",
+    "url": "https://github.com/jmmana/WarToolsAI"
+  },
+  {
+    "createdAt": "2026-12-01T09:39:42Z",
+    "description": "One session interface for Claude Code (Claude Agent SDK) and Codex (codex app-server), for running them unattended from Node.",
+    "fullName": "selan-ai/agent-runtime",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-01T09:42:42Z",
+    "url": "https://github.com/selan-ai/agent-runtime"
+  },
+  {
+    "createdAt": "2026-11-21T20:08:53Z",
+    "description": "Release history (version, date, breaking flag) of 60 AI coding agents, SDKs, agent frameworks and local LLM runtimes. CSV + JSON, updated daily.",
+    "fullName": "onurhuseyinkocak/ai-dev-tool-releases",
+    "license": "CC-BY-4.0",
+    "updatedAt": "2026-11-21T20:09:23Z",
+    "url": "https://github.com/onurhuseyinkocak/ai-dev-tool-releases"
+  },
+  {
+    "createdAt": "2026-12-01T18:36:03Z",
+    "description": "The upgrade order your stack can actually take, and the Relate graph path that explains each step. OS ↔ runtime ↔ database ↔ framework compatibility graph on Relate by Neo4j, with a CLI and MCP tools for coding agents.",
+    "fullName": "wanxinwanxin/lockstep",
+    "license": "MIT",
+    "updatedAt": "2026-12-01T19:48:51Z",
+    "url": "https://github.com/wanxinwanxin/lockstep"
+  },
+  {
+    "createdAt": "2026-11-08T14:27:44Z",
+    "description": "Dunlin C: compact C agent runtime, command-line shell, native Copilot clients and curated plugin indexes. Work in progress; audio/video is experimental TODO.",
+    "fullName": "ailifelab/dunlin-c",
+    "license": null,
+    "updatedAt": "2026-11-08T17:32:22Z",
+    "url": "https://github.com/ailifelab/dunlin-c"
+  },
+  {
+    "createdAt": "2026-12-04T15:46:14Z",
+    "description": "Git-aware checks for AI coding agents. Hooks for Claude Code, Codex, Gemini, Kimi and Qwen. Muse Code wrapper, bounded retries and local HTML reports. No runtime dependencies.",
+    "fullName": "alebgl77/VerifyLoop",
+    "license": null,
+    "updatedAt": "2026-12-04T16:23:49Z",
+    "url": "https://github.com/alebgl77/VerifyLoop"
+  },
+  {
+    "createdAt": "2026-12-06T14:24:15Z",
+    "description": "A mouse-friendly TypeScript terminal agent with an independent Node.js runtime, inspired by Microsoft Research Freehand.",
+    "fullName": "Lingxi-AI-cn/freehand-tui",
+    "license": null,
+    "updatedAt": "2026-12-06T14:24:18Z",
+    "url": "https://github.com/Lingxi-AI-cn/freehand-tui"
+  },
+  {
+    "createdAt": "2026-11-23T16:01:40Z",
+    "description": "Claude Code Agent SDK runtime integration for AgentTeams",
+    "fullName": "agentteams-group/agentteams-harness-claudecode",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-24T15:35:14Z",
+    "url": "https://github.com/agentteams-group/agentteams-harness-claudecode"
+  }
+]

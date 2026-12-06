@@ -1790,5 +1790,12 @@
     "discoveredAt": "2026-12-04",
     "signalUrl": "https://github.com/multica-ai/multica",
     "reason": "Authenticated deterministic scan identified a plausible agent infrastructure project. Confirm implementation scope, repository license and product provenance before promotion."
+  },
+  {
+    "name": "Agent Console (wgytcdx)",
+    "url": "https://github.com/wgytcdx/agent-console-oss",
+    "discoveredAt": "2026-12-06",
+    "signalUrl": "https://github.com/wgytcdx/agent-console-oss",
+    "reason": "Recent GitHub lane found an MIT local multi-agent console for parallel coding agents created 2026-12-05. Its name fuzzily matches the deferred LockedinLabs Agent Console record; confirm distinct identity, provenance and maintenance before promotion."
   }
 ]

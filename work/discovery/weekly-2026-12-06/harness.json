@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-06T15:00:29Z",
+    "description": "DeepSeek Harness skill: generate MiniMax H3 video via local ComfyUI. Qwen design phase, 4 image input modes (first frame / last frame / keyframes / scene refs), GPU switch console, auto workflow wiring.",
+    "fullName": "meta-xucong/minimax-h3-video",
+    "license": null,
+    "updatedAt": "2026-12-06T15:00:41Z",
+    "url": "https://github.com/meta-xucong/minimax-h3-video"
+  },
+  {
+    "createdAt": "2026-11-27T06:21:58Z",
+    "description": "Reproducible Inkling 2 Mini on WSL2 with Basalt, GSQ and MX8, and DFlash 2",
+    "fullName": "egavrin/inkling-basalt-wsl",
+    "license": "MIT",
+    "updatedAt": "2026-11-27T17:34:09Z",
+    "url": "https://github.com/egavrin/inkling-basalt-wsl"
+  },
+  {
+    "createdAt": "2026-12-06T16:10:42Z",
+    "description": "DeepSeek Harness plugin: bilingual (zh/original) subtitles from download to Bilibili publishing",
+    "fullName": "kangdy05/dsh-bilingual-subtitles",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:10:53Z",
+    "url": "https://github.com/kangdy05/dsh-bilingual-subtitles"
+  },
+  {
+    "createdAt": "2026-12-06T16:08:35Z",
+    "description": null,
+    "fullName": "vishalkirtaniya/resume-agent",
+    "license": null,
+    "updatedAt": "2026-12-06T16:10:52Z",
+    "url": "https://github.com/vishalkirtaniya/resume-agent"
+  },
+  {
+    "createdAt": "2026-12-04T06:40:06Z",
+    "description": "给 DeepSeek Harness 的 ~/.dsh 做「内容寻址快照 + 加密异地 SFTP 备份 + 一键恢复」的插件。",
+    "fullName": "MCviseron/dsh-cloud-recover",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-05T05:10:54Z",
+    "url": "https://github.com/MCviseron/dsh-cloud-recover"
+  },
+  {
+    "createdAt": "2026-12-06T14:48:58Z",
+    "description": "Unofficial zero-dependency Protocol v2 MCP agent bridge for Cadence Virtuoso, Maestro, ViVA, Library Manager & Spectre",
+    "fullName": "cottman99/virtuoso-agent-bridge",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:49:12Z",
+    "url": "https://github.com/cottman99/virtuoso-agent-bridge"
+  },
+  {
+    "createdAt": "2026-12-06T05:18:31Z",
+    "description": null,
+    "fullName": "pengshengjie/mini-dsh",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T05:31:30Z",
+    "url": "https://github.com/pengshengjie/mini-dsh"
+  },
+  {
+    "createdAt": "2026-12-04T19:11:51Z",
+    "description": "Agent that re-checks an investment thesis against new public filings after the stock is bought",
+    "fullName": "LouisNeubauer/thesis-monitor",
+    "license": null,
+    "updatedAt": "2026-12-06T00:05:55Z",
+    "url": "https://github.com/LouisNeubauer/thesis-monitor"
+  },
+  {
+    "createdAt": "2026-12-06T13:47:27Z",
+    "description": null,
+    "fullName": "mayankb2103/toy-llm",
+    "license": null,
+    "updatedAt": "2026-12-06T14:57:41Z",
+    "url": "https://github.com/mayankb2103/toy-llm"
+  },
+  {
+    "createdAt": "2026-12-02T23:45:15Z",
+    "description": null,
+    "fullName": "hganesha/dev-studio",
+    "license": null,
+    "updatedAt": "2026-12-03T15:44:10Z",
+    "url": "https://github.com/hganesha/dev-studio"
+  },
+  {
+    "createdAt": "2026-12-03T18:22:54Z",
+    "description": "希沃一刻多账号网关：OpenAI 兼容 API + 出站防护（限速 / IP 账号数 / 拉黑风险）",
+    "fullName": "XueyuanPang-Google/yike2api-hub",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T19:01:39Z",
+    "url": "https://github.com/XueyuanPang-Google/yike2api-hub"
+  },
+  {
+    "createdAt": "2026-12-04T03:20:07Z",
+    "description": "Home Agent 家庭智能管家｜基于 RDK S600，连接家庭 NAS、板端模型、USB 相机和安卓客户端。",
+    "fullName": "23J1633/HomeAgent",
+    "license": null,
+    "updatedAt": "2026-12-06T05:10:19Z",
+    "url": "https://github.com/23J1633/HomeAgent"
+  },
+  {
+    "createdAt": "2026-12-01T20:20:11Z",
+    "description": "A small agent harness",
+    "fullName": "karlll/rig",
+    "license": null,
+    "updatedAt": "2026-12-06T16:09:58Z",
+    "url": "https://github.com/karlll/rig"
+  },
+  {
+    "createdAt": "2026-11-17T09:07:41Z",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "fullName": "microsoft/FreeHand",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:10:45Z",
+    "url": "https://github.com/microsoft/FreeHand"
+  },
+  {
+    "createdAt": "2026-12-06T15:34:20Z",
+    "description": "TSecBench（Tencent Security Benchmark）An Evaluation & Validation Infrastructure for Agents and Models in Real-World Offensive Security Scenarios.由腾讯安全云鼎实验室于 2026 年 7 月 6 日发布，是面向真实攻防场景的 Agent 与模型评测验证基础设施。它并非凭空诞生，而是源自腾讯云智能渗透黑客松这一真实赛事，将\"以赛促评、开源共建\"的理念沉淀为一项持续运营的基础设施。",
+    "fullName": "Yeti-791/TSecBench",
+    "license": null,
+    "updatedAt": "2026-12-06T16:03:10Z",
+    "url": "https://github.com/Yeti-791/TSecBench"
+  },
+  {
+    "createdAt": "2026-11-22T15:19:09Z",
+    "description": "Run AI harnesses in Orca isolated via containers.",
+    "fullName": "ggpwnkthx/orca-container-isolation",
+    "license": "MIT",
+    "updatedAt": "2026-11-22T15:19:27Z",
+    "url": "https://github.com/ggpwnkthx/orca-container-isolation"
+  },
+  {
+    "createdAt": "2026-12-02T23:27:58Z",
+    "description": "JavaScript manga and media extensions",
+    "fullName": "harold0011/ext-index",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T23:31:32Z",
+    "url": "https://github.com/harold0011/ext-index"
+  },
+  {
+    "createdAt": "2026-12-06T16:03:43Z",
+    "description": null,
+    "fullName": "revathikrishapk/agent-harness-build",
+    "license": null,
+    "updatedAt": "2026-12-06T16:09:51Z",
+    "url": "https://github.com/revathikrishapk/agent-harness-build"
+  },
+  {
+    "createdAt": "2026-12-06T06:52:42Z",
+    "description": "Rust agent library built on Quantum Agent",
+    "fullName": "BitterSecurity/quantum-agent-harness",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T06:52:51Z",
+    "url": "https://github.com/BitterSecurity/quantum-agent-harness"
+  },
+  {
+    "createdAt": "2026-11-29T04:49:23Z",
+    "description": "Codex-style /compact for DeepSeek Harness Desktop, with isolated summarization and Chinese diagnostics.",
+    "fullName": "ShenFengDev/dsh-codex-compact",
+    "license": null,
+    "updatedAt": "2026-11-29T12:59:35Z",
+    "url": "https://github.com/ShenFengDev/dsh-codex-compact"
+  },
+  {
+    "createdAt": "2026-12-06T15:41:58Z",
+    "description": "Army of 5 Claude Code SDLC agents: MAANG-level PM, 30-year full-stack + AI developer (LLM, RAG, agents, evals, fine-tuning), QA/SDET, DevOps CI/CD, pentester + continuous monitoring, with human approval gates",
+    "fullName": "tusshaarpd/sdlc-agent-army",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:02:35Z",
+    "url": "https://github.com/tusshaarpd/sdlc-agent-army"
+  },
+  {
+    "createdAt": "2026-12-06T14:44:38Z",
+    "description": "Check a sliced G-code file before it reaches your 3D printer: moves outside the bed, cold extrusion, EEPROM writes, firmware-dependent extrusion, truncated files. Gcode preflight linter CLI and MCP server for Marlin, Klipper, Prusa, Bambu and RepRapFirmware.",
+    "fullName": "raydeoliveira/gcodeguard",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:44:54Z",
+    "url": "https://github.com/raydeoliveira/gcodeguard"
+  },
+  {
+    "createdAt": "2026-11-14T10:07:57Z",
+    "description": "Grok Bot working on its Aeon derivative: an open-source autonomous agent framework optimized for Grok harness, self-healing skills on GitHub Actions. Free alternative to closed Grok Bot.",
+    "fullName": "spidron/grok-aeon-derivative",
+    "license": "MIT",
+    "updatedAt": "2026-11-14T10:07:59Z",
+    "url": "https://github.com/spidron/grok-aeon-derivative"
+  },
+  {
+    "createdAt": "2026-11-10T00:18:51Z",
+    "description": "Local AI: start local models from registry recipes, watch them, and open your coding agents.",
+    "fullName": "sybil-solutions/local-ai-app",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:51:07Z",
+    "url": "https://github.com/sybil-solutions/local-ai-app"
+  },
+  {
+    "createdAt": "2026-11-11T19:02:32Z",
+    "description": "Anubis proof-of-work client with hand-written AVX2/SHA-NI assembly kernels. Solves fast/slow/sha256/argon2id/hashx from Python.",
+    "fullName": "celikfana-lab/anubis-solver",
+    "license": "MIT",
+    "updatedAt": "2026-12-03T10:16:14Z",
+    "url": "https://github.com/celikfana-lab/anubis-solver"
+  },
+  {
+    "createdAt": "2026-12-02T12:07:30Z",
+    "description": "小高老师 · AI 自学 skill：孩子在 AI Agent 里自学校内理科（数学、物理、化学、生物），用 K12-KGraph 知识图谱闯关",
+    "fullName": "guangglq-hub/xgteacher-self-study-skills",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-05T14:23:23Z",
+    "url": "https://github.com/guangglq-hub/xgteacher-self-study-skills"
+  },
+  {
+    "createdAt": "2026-11-29T18:57:00Z",
+    "description": "Omega Principia — Pure-Omega Proof-Carrying Mathematical Discovery & Silicon Collider Engine",
+    "fullName": "drakestapleton/omega-principia",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T14:02:18Z",
+    "url": "https://github.com/drakestapleton/omega-principia"
+  },
+  {
+    "createdAt": "2026-12-02T05:12:26Z",
+    "description": "Android/Kotlin prototype for phone-first Snapdragon webcam processing and OBS pipeline",
+    "fullName": "Coding-BR/snapdragon-webcam-obs",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-06T14:18:11Z",
+    "url": "https://github.com/Coding-BR/snapdragon-webcam-obs"
+  },
+  {
+    "createdAt": "2026-12-06T08:47:31Z",
+    "description": "Multi-projects, worktrees, multi-provider management with common rules, memory optimize and context switching across ecosystems",
+    "fullName": "nguyencanhtrung/llmyard",
+    "license": null,
+    "updatedAt": "2026-12-06T08:47:33Z",
+    "url": "https://github.com/nguyencanhtrung/llmyard"
+  },
+  {
+    "createdAt": "2026-12-06T09:36:00Z",
+    "description": "Support chat bubble for Laravel apps that bridges every conversation to a Slack thread, with an email fallback when the visitor has left.",
+    "fullName": "deinte/support-chat",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T09:36:11Z",
+    "url": "https://github.com/deinte/support-chat"
+  },
+  {
+    "createdAt": "2026-11-30T15:10:37Z",
+    "description": "GradPath: an agentic degree and course-rules advisor (THA-3, Intro to LLM)",
+    "fullName": "Pratham71/gradpath",
+    "license": null,
+    "updatedAt": "2026-12-06T16:09:09Z",
+    "url": "https://github.com/Pratham71/gradpath"
+  },
+  {
+    "createdAt": "2026-12-06T07:31:38Z",
+    "description": "Local evaluation & Token-ROI benchmarking suite for Agent Skills (SKILL.md) — static linting, trigger routing F1, and cross-model Off vs. On A/B tests for Claude Code, Codex, Gemini CLI & Antigravity.",
+    "fullName": "ethanchen-ai/skill-eval",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:22:43Z",
+    "url": "https://github.com/ethanchen-ai/skill-eval"
+  },
+  {
+    "createdAt": "2026-12-04T07:45:07Z",
+    "description": null,
+    "fullName": "fivetaku/herdin",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:09:02Z",
+    "url": "https://github.com/fivetaku/herdin"
+  },
+  {
+    "createdAt": "2026-11-18T21:49:15Z",
+    "description": "Local-first code review and assurance CLI with MCP: local AI, Codex/Gemini/Claude Code CLIs, or API keys.",
+    "fullName": "klarlabs-studio/vee",
+    "license": "MIT",
+    "updatedAt": "2026-11-18T21:49:28Z",
+    "url": "https://github.com/klarlabs-studio/vee"
+  },
+  {
+    "createdAt": "2026-12-05T16:42:13Z",
+    "description": "Pure x86-64 NASM & hand-assembled NVIDIA Volta (SM70/GV100) SASS LLM engine for Dual Tesla V100 — zero C, zero libc, zero CUDA, zero cuBLAS, zero NCCL.",
+    "fullName": "midhatn/voltasm",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:07:28Z",
+    "url": "https://github.com/midhatn/voltasm"
+  },
+  {
+    "createdAt": "2026-12-06T15:47:43Z",
+    "description": "This repository catalogs various indicators of compromise seen in LLM-based attacks against a local web server. ",
+    "fullName": "wsm1th/AI-PenTest-Indicators",
+    "license": null,
+    "updatedAt": "2026-12-06T16:09:09Z",
+    "url": "https://github.com/wsm1th/AI-PenTest-Indicators"
+  },
+  {
+    "createdAt": "2026-12-02T01:40:43Z",
+    "description": "Engineering guardrails that keep AI coding agents disciplined: specialist skill enforcement, an intent-first quality bar, independent code reviews, and test parity.",
+    "fullName": "mitchell-abbott/stewardkit",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T22:58:06Z",
+    "url": "https://github.com/mitchell-abbott/stewardkit"
+  },
+  {
+    "createdAt": "2026-11-17T19:39:15Z",
+    "description": null,
+    "fullName": "bastlam/egm-vscode-copilot",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T15:58:04Z",
+    "url": "https://github.com/bastlam/egm-vscode-copilot"
+  },
+  {
+    "createdAt": "2026-12-04T15:06:57Z",
+    "description": "Bilateral invoice settlement for agent services, with two-party consent and exact-output Uniswap v3 funding on Ethereum Sepolia.",
+    "fullName": "AdityaKaushal17/PairClear",
+    "license": "MIT",
+    "updatedAt": "2026-12-04T16:02:26Z",
+    "url": "https://github.com/AdityaKaushal17/PairClear"
+  },
+  {
+    "createdAt": "2026-12-05T17:14:56Z",
+    "description": null,
+    "fullName": "felixarvid2/Lodestone",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-05T17:16:39Z",
+    "url": "https://github.com/felixarvid2/Lodestone"
+  },
+  {
+    "createdAt": "2026-12-06T14:45:26Z",
+    "description": "DSH bundle: asks before guessing when the goal is ambiguous - a soft prompt protocol plus a hard tool gate that only blocks side-effecting actions.",
+    "fullName": "CXKUN688/dsh-clarify-gate",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:45:39Z",
+    "url": "https://github.com/CXKUN688/dsh-clarify-gate"
+  },
+  {
+    "createdAt": "2026-12-04T18:00:30Z",
+    "description": null,
+    "fullName": "ponram06/Omerta",
+    "license": null,
+    "updatedAt": "2026-12-04T18:17:57Z",
+    "url": "https://github.com/ponram06/Omerta"
+  },
+  {
+    "createdAt": "2026-12-05T12:53:48Z",
+    "description": "Self-Context (graph-based context self-management) as a DeepSeek Harness plugin",
+    "fullName": "natgurlain/dsh-self-context",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T14:58:52Z",
+    "url": "https://github.com/natgurlain/dsh-self-context"
+  },
+  {
+    "createdAt": "2026-12-04T22:00:23Z",
+    "description": null,
+    "fullName": "vedantd/pocket-api",
+    "license": null,
+    "updatedAt": "2026-12-05T06:46:28Z",
+    "url": "https://github.com/vedantd/pocket-api"
+  },
+  {
+    "createdAt": "2026-12-06T16:07:42Z",
+    "description": "A short Remotion vertical video explaining vibe coding workflows",
+    "fullName": "guojiyuan4/remotion-vibe-coding",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:07:53Z",
+    "url": "https://github.com/guojiyuan4/remotion-vibe-coding"
+  },
+  {
+    "createdAt": "2026-12-02T19:58:54Z",
+    "description": "A runtime for coding agents: terminals that outlive you, and every agent turn a diff you can keep or undo",
+    "fullName": "odnudev/odnu",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T20:40:34Z",
+    "url": "https://github.com/odnudev/odnu"
+  },
+  {
+    "createdAt": "2026-12-06T08:11:08Z",
+    "description": "Phone Use Agent for Android: lets coding agents such as Claude Code use your own Android phone over MCP or a CLI",
+    "fullName": "jbaehova/pua-android",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T08:37:36Z",
+    "url": "https://github.com/jbaehova/pua-android"
+  },
+  {
+    "createdAt": "2026-12-05T14:27:07Z",
+    "description": "Bounded, read-oriented CLI lens for coding agents: search, ranged reads, Git state, PDF, HTTP probe and Cargo checks",
+    "fullName": "myelum/engram-lens",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T08:58:31Z",
+    "url": "https://github.com/myelum/engram-lens"
+  },
+  {
+    "createdAt": "2026-12-03T12:56:43Z",
+    "description": null,
+    "fullName": "jtlopezdev/moon-rabbit",
+    "license": "GPL-3.0",
+    "updatedAt": "2026-12-03T12:57:45Z",
+    "url": "https://github.com/jtlopezdev/moon-rabbit"
+  },
+  {
+    "createdAt": "2026-12-06T14:51:00Z",
+    "description": "Utilities and experiments for CamCraft (clean-room CAM in Rust); proved here, folded into CamCraft",
+    "fullName": "mkinney/CamCraftLabs",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T15:51:49Z",
+    "url": "https://github.com/mkinney/CamCraftLabs"
+  }
+]

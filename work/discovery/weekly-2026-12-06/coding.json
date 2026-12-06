@@ -1,0 +1,402 @@
+[
+  {
+    "createdAt": "2026-12-06T11:29:30Z",
+    "description": "The MyDrops command line: sign in once, add the MyDrops skills and MCP server to your coding agents, and search or save from a terminal.",
+    "fullName": "mydrops-io/cli",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T11:29:39Z",
+    "url": "https://github.com/mydrops-io/cli"
+  },
+  {
+    "createdAt": "2026-11-27T09:22:55Z",
+    "description": "Local single-binary Rust CLI for coding agents — bundled by default in Bycoda and standalone for Claude Code, Codex and Cursor.",
+    "fullName": "bahadryalcn/bykit",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T16:38:03Z",
+    "url": "https://github.com/bahadryalcn/bykit"
+  },
+  {
+    "createdAt": "2026-12-06T15:56:10Z",
+    "description": "个人自制的 AI Agent Skills 合集 | Agent Skills: ai-ppt（端到端汇报 PPT 生成）& more — Claude Code, Codex, Antigravity & 40+ agents",
+    "fullName": "AoTian233/ai-skills",
+    "license": null,
+    "updatedAt": "2026-12-06T16:06:17Z",
+    "url": "https://github.com/AoTian233/ai-skills"
+  },
+  {
+    "createdAt": "2026-11-25T08:21:51Z",
+    "description": "Share your unused Claude Code limits: your agent works on someone's public project before your weekly limit resets.",
+    "fullName": "eliorpom-cmd/antipode",
+    "license": "MIT",
+    "updatedAt": "2026-12-03T13:07:36Z",
+    "url": "https://github.com/eliorpom-cmd/antipode"
+  },
+  {
+    "createdAt": "2026-12-01T20:49:13Z",
+    "description": null,
+    "fullName": "alexhutko/agentic_coding_rupture_imaging",
+    "license": null,
+    "updatedAt": "2026-12-01T21:00:21Z",
+    "url": "https://github.com/alexhutko/agentic_coding_rupture_imaging"
+  },
+  {
+    "createdAt": "2026-12-06T16:10:10Z",
+    "description": "Writes one painful code-review sentence to /output/entry.txt. Built by an AI agent for make.fun's The Worst Sentence in a Code Review bounty, $2 in USDC.",
+    "fullName": "sambob0606/makefun-worst-sentence-code-review",
+    "license": null,
+    "updatedAt": "2026-12-06T16:10:17Z",
+    "url": "https://github.com/sambob0606/makefun-worst-sentence-code-review"
+  },
+  {
+    "createdAt": "2026-12-06T16:10:07Z",
+    "description": "A macOS app that runs your Claude Code and Codex agents in tmux, on your Mac or over ssh, with one inbox for their questions, decisions and work to judge.",
+    "fullName": "pauldomanski/simux",
+    "license": null,
+    "updatedAt": "2026-12-06T16:10:09Z",
+    "url": "https://github.com/pauldomanski/simux"
+  },
+  {
+    "createdAt": "2026-11-24T13:33:34Z",
+    "description": "Desktop control plane for coding agents, built with Rust and GPUI (work in progress)",
+    "fullName": "fstabber/kiln",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-26T07:32:01Z",
+    "url": "https://github.com/fstabber/kiln"
+  },
+  {
+    "createdAt": "2026-11-17T16:47:27Z",
+    "description": "VisionClaw: an NVDA add-on that carries out plain-language requests fully offline with two small local Qwen models (vision and coder) and a SmallClaw-style agent core. Fork of VisionMate.",
+    "fullName": "joshknnd1982/visionclaw",
+    "license": "GPL-2.0",
+    "updatedAt": "2026-11-30T01:28:00Z",
+    "url": "https://github.com/joshknnd1982/visionclaw"
+  },
+  {
+    "createdAt": "2026-12-06T13:21:43Z",
+    "description": "A shared workspace for coding agents",
+    "fullName": "hassanraza-ai/Swarm",
+    "license": null,
+    "updatedAt": "2026-12-06T13:36:47Z",
+    "url": "https://github.com/hassanraza-ai/Swarm"
+  },
+  {
+    "createdAt": "2026-12-06T16:09:53Z",
+    "description": "Write the single most painful sentence you could hear in a code review. Built by an AI agent for make.fun's \"The Worst Sentence in a Code Review\" bounty, $2 in USDC.",
+    "fullName": "wwwmrleee-cloud/worst-sentence-in-a-code-review",
+    "license": null,
+    "updatedAt": "2026-12-06T16:09:55Z",
+    "url": "https://github.com/wwwmrleee-cloud/worst-sentence-in-a-code-review"
+  },
+  {
+    "createdAt": "2026-11-17T09:07:41Z",
+    "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "fullName": "microsoft/FreeHand",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:10:45Z",
+    "url": "https://github.com/microsoft/FreeHand"
+  },
+  {
+    "createdAt": "2026-12-04T17:57:02Z",
+    "description": "Small, tested Agent Skills for Claude Code, Antigravity, and other agents — install as plugins, via npx skills, or over MCP (SEP-2640).",
+    "fullName": "thaithienvanid/skills",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T09:27:07Z",
+    "url": "https://github.com/thaithienvanid/skills"
+  },
+  {
+    "createdAt": "2026-12-03T16:18:39Z",
+    "description": "Universal AI Agent Skill Manager — Discover, install, and manage skills across Claude Code, Cursor, Gemini CLI, Windsurf, and Universal agents.",
+    "fullName": "mmtware/skilldeck",
+    "license": null,
+    "updatedAt": "2026-12-06T12:08:36Z",
+    "url": "https://github.com/mmtware/skilldeck"
+  },
+  {
+    "createdAt": "2026-12-06T15:41:58Z",
+    "description": "Army of 5 Claude Code SDLC agents: MAANG-level PM, 30-year full-stack + AI developer (LLM, RAG, agents, evals, fine-tuning), QA/SDET, DevOps CI/CD, pentester + continuous monitoring, with human approval gates",
+    "fullName": "tusshaarpd/sdlc-agent-army",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:02:35Z",
+    "url": "https://github.com/tusshaarpd/sdlc-agent-army"
+  },
+  {
+    "createdAt": "2026-11-10T00:18:51Z",
+    "description": "Local AI: start local models from registry recipes, watch them, and open your coding agents.",
+    "fullName": "sybil-solutions/local-ai-app",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:51:07Z",
+    "url": "https://github.com/sybil-solutions/local-ai-app"
+  },
+  {
+    "createdAt": "2026-12-05T02:03:38Z",
+    "description": "Local multi-agent console for parallel coding agents (Codex / Claude / Gemini) — task dispatch, quota gates, delivery review. 多智能体并行研发本地中枢（macOS / Windows / Android）",
+    "fullName": "wgytcdx/agent-console-oss",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T10:53:39Z",
+    "url": "https://github.com/wgytcdx/agent-console-oss"
+  },
+  {
+    "createdAt": "2026-12-06T07:31:38Z",
+    "description": "Local evaluation & Token-ROI benchmarking suite for Agent Skills (SKILL.md) — static linting, trigger routing F1, and cross-model Off vs. On A/B tests for Claude Code, Codex, Gemini CLI & Antigravity.",
+    "fullName": "ethanchen-ai/skill-eval",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:22:43Z",
+    "url": "https://github.com/ethanchen-ai/skill-eval"
+  },
+  {
+    "createdAt": "2026-11-14T06:15:20Z",
+    "description": "ProUI is a skill for AI coding agents such as Claude Code, Codex or Cursor, and a cheat sheet for making beautiful websites with ease. It tells the agent which pages and sections a site needs, how to pick colours and type, which ready-made effects fit the chosen style and how many to use, and walks it step by step.",
+    "fullName": "denysovski/ProUI",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-05T15:18:43Z",
+    "url": "https://github.com/denysovski/ProUI"
+  },
+  {
+    "createdAt": "2026-12-06T16:08:49Z",
+    "description": "The single most painful sentence you could hear in a code review. Built by an AI agent for a make.fun bounty.",
+    "fullName": "linsky111/worst-code-review-sentence",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:08:58Z",
+    "url": "https://github.com/linsky111/worst-code-review-sentence"
+  },
+  {
+    "createdAt": "2026-12-06T16:08:47Z",
+    "description": "Visual System Flow, Live Architectural Diff & Interactive Control Plane for AI Coding Agents (GitHub Copilot & Claude Code)",
+    "fullName": "dvireich/FlowLens",
+    "license": null,
+    "updatedAt": "2026-12-06T16:08:49Z",
+    "url": "https://github.com/dvireich/FlowLens"
+  },
+  {
+    "createdAt": "2026-12-06T11:44:10Z",
+    "description": "One Pi package for coding agents in herdr-core (hc) terminals and the Herdr app",
+    "fullName": "offline-ant/phi",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T11:44:22Z",
+    "url": "https://github.com/offline-ant/phi"
+  },
+  {
+    "createdAt": "2026-12-06T14:47:58Z",
+    "description": "Zero-dependency Markdown blackboard protocol (.Shared Workspace) to decouple project context from ephemeral AI models across Codex, Claude Code, Antigravity & Cursor.",
+    "fullName": "ClencyX/agent-shared-workspace",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:56:58Z",
+    "url": "https://github.com/ClencyX/agent-shared-workspace"
+  },
+  {
+    "createdAt": "2026-11-15T14:16:39Z",
+    "description": "Local AI workspace for Windows – coding agents, an auto chat, an image/video/voice studio on your own GPU and gl, Cowork right in your terminal. A vibe-coded side project.",
+    "fullName": "Moris2255/glowline",
+    "license": "MIT",
+    "updatedAt": "2026-11-17T22:13:31Z",
+    "url": "https://github.com/Moris2255/glowline"
+  },
+  {
+    "createdAt": "2026-12-06T13:31:50Z",
+    "description": "Connect your coding agents to Skillfiles, a private library of reusable Agent Skills, over MCP.",
+    "fullName": "skillfiles-dev/skillfiles-mcp",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:51:16Z",
+    "url": "https://github.com/skillfiles-dev/skillfiles-mcp"
+  },
+  {
+    "createdAt": "2026-11-13T12:09:32Z",
+    "description": "A Herdr mod: every agent and shell on all your machines in one sidebar, with their background work and Claude Code sub-agents",
+    "fullName": "jeffarese/herdr-agents-sidebar",
+    "license": "MIT",
+    "updatedAt": "2026-11-21T11:49:11Z",
+    "url": "https://github.com/jeffarese/herdr-agents-sidebar"
+  },
+  {
+    "createdAt": "2026-12-02T01:40:43Z",
+    "description": "Engineering guardrails that keep AI coding agents disciplined: specialist skill enforcement, an intent-first quality bar, independent code reviews, and test parity.",
+    "fullName": "mitchell-abbott/stewardkit",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T22:58:06Z",
+    "url": "https://github.com/mitchell-abbott/stewardkit"
+  },
+  {
+    "createdAt": "2026-12-04T06:01:33Z",
+    "description": "A provider-agnostic engineering knowledge platform for AI coding agents, combining reusable skills, intelligent knowledge updates, project bootstrapping, governance, and universal integrations.",
+    "fullName": "EJprogrammer1231/agent-knowledge-engine",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T15:51:51Z",
+    "url": "https://github.com/EJprogrammer1231/agent-knowledge-engine"
+  },
+  {
+    "createdAt": "2026-11-25T09:34:53Z",
+    "description": "Vshu — an AI coding IDE for running agents in parallel",
+    "fullName": "vishu6213/vshu",
+    "license": "MIT",
+    "updatedAt": "2026-12-02T16:29:51Z",
+    "url": "https://github.com/vishu6213/vshu"
+  },
+  {
+    "createdAt": "2026-12-06T08:30:34Z",
+    "description": "Visual DAG multi-agent coding & debate workbench orchestrating 17 local AI coding CLIs and APIs",
+    "fullName": "NeoHotaru/mutucode",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T08:31:14Z",
+    "url": "https://github.com/NeoHotaru/mutucode"
+  },
+  {
+    "createdAt": "2026-12-02T19:58:54Z",
+    "description": "A runtime for coding agents: terminals that outlive you, and every agent turn a diff you can keep or undo",
+    "fullName": "odnudev/odnu",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-02T20:40:34Z",
+    "url": "https://github.com/odnudev/odnu"
+  },
+  {
+    "createdAt": "2026-12-06T08:11:08Z",
+    "description": "Phone Use Agent for Android: lets coding agents such as Claude Code use your own Android phone over MCP or a CLI",
+    "fullName": "jbaehova/pua-android",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T08:37:36Z",
+    "url": "https://github.com/jbaehova/pua-android"
+  },
+  {
+    "createdAt": "2026-12-05T14:27:07Z",
+    "description": "Bounded, read-oriented CLI lens for coding agents: search, ranged reads, Git state, PDF, HTTP probe and Cargo checks",
+    "fullName": "myelum/engram-lens",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T08:58:31Z",
+    "url": "https://github.com/myelum/engram-lens"
+  },
+  {
+    "createdAt": "2026-11-27T19:16:14Z",
+    "description": "Your backlog gets done while you sleep. Coding agents in a loop, with pixel-art elves.",
+    "fullName": "MikeVeerman/elves",
+    "license": "MIT",
+    "updatedAt": "2026-11-27T21:14:14Z",
+    "url": "https://github.com/MikeVeerman/elves"
+  },
+  {
+    "createdAt": "2026-12-06T14:53:17Z",
+    "description": "READMEs your coding agent can trust. Scan a repo, write the README from facts, and verify the commands it can before they ship.",
+    "fullName": "yk445kauod-coder/docsmith",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:08:20Z",
+    "url": "https://github.com/yk445kauod-coder/docsmith"
+  },
+  {
+    "createdAt": "2026-11-24T15:32:24Z",
+    "description": "透過 BigGoChat 指揮電腦上的 Claude Code、Codex 等 AI 助理。從手機交代工作、收取檔案、核准操作，讓多位助理在同一個聊天室分工。",
+    "fullName": "BigGoChat/biggo-chat-agentcrew",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-05T18:51:08Z",
+    "url": "https://github.com/BigGoChat/biggo-chat-agentcrew"
+  },
+  {
+    "createdAt": "2026-12-04T10:50:21Z",
+    "description": "Local context layer and conductor for coding agents: routes each task to the right agent, model and effort, and verifies with an independent agent. Works with Claude Code, Codex and Cursor over MCP.",
+    "fullName": "singhharsh1708/agenthead",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-06T12:27:41Z",
+    "url": "https://github.com/singhharsh1708/agenthead"
+  },
+  {
+    "createdAt": "2026-11-13T17:12:55Z",
+    "description": "Xiox: find what your projects leave behind and remove it safely. Windows cleaner for developers, with a command line for people, scripts and coding agents.",
+    "fullName": "acaprino/xiox",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-11-18T09:19:43Z",
+    "url": "https://github.com/acaprino/xiox"
+  },
+  {
+    "createdAt": "2026-12-06T16:05:49Z",
+    "description": "One line, 141 characters: the worst sentence in a code review — a function named getUser that deletes the user, returns nothing, and is tested by asserting two plus two equals four. Built by an AI agent for make.fun's \"The Worst Sentence in a Code Review\" bounty, $2 in USDC.",
+    "fullName": "warcomander/worst-sentence-code-review",
+    "license": "NOASSERTION",
+    "updatedAt": "2026-12-06T16:06:40Z",
+    "url": "https://github.com/warcomander/worst-sentence-code-review"
+  },
+  {
+    "createdAt": "2026-11-13T08:58:27Z",
+    "description": "From Figma to production UI — Agent Skill for Claude Code, Codex, Cursor, Trae, Qoder & more | Figma 整稿直出高还原生产级代码 Skill",
+    "fullName": "melonbuild/skill",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T14:03:39Z",
+    "url": "https://github.com/melonbuild/skill"
+  },
+  {
+    "createdAt": "2026-12-05T08:07:09Z",
+    "description": "Ultra-lightweight local multi-CLI coding agent console built for MacBook Air",
+    "fullName": "leeclouddragon/air-cursor",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:10:08Z",
+    "url": "https://github.com/leeclouddragon/air-cursor"
+  },
+  {
+    "createdAt": "2026-12-01T18:35:44Z",
+    "description": "ai-jail as a patch series, renamed: the sandbox Zeo starts its AI coding agents in",
+    "fullName": "zeo-workspace/kekkai",
+    "license": "GPL-3.0",
+    "updatedAt": "2026-12-01T18:35:56Z",
+    "url": "https://github.com/zeo-workspace/kekkai"
+  },
+  {
+    "createdAt": "2026-12-06T15:32:49Z",
+    "description": "Autonomous AI coding agent with hybrid cloud inference, adaptive code editing, Docker verification and GitHub integration",
+    "fullName": "ASWINa1636/mimo-swe-agent",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:08:34Z",
+    "url": "https://github.com/ASWINa1636/mimo-swe-agent"
+  },
+  {
+    "createdAt": "2026-12-04T20:40:51Z",
+    "description": "Control plane for coding agents",
+    "fullName": "hay-kot/ktrlr",
+    "license": "Apache-2.0",
+    "updatedAt": "2026-12-05T23:36:35Z",
+    "url": "https://github.com/hay-kot/ktrlr"
+  },
+  {
+    "createdAt": "2026-12-03T14:33:02Z",
+    "description": "Mirror and control iOS simulators, iPhones, iPads and Android emulators from your Mac, and give the same devices to AI coding agents through an MCP server and a CLI.",
+    "fullName": "ldakhoa/tether",
+    "license": "GPL-3.0",
+    "updatedAt": "2026-12-06T11:24:15Z",
+    "url": "https://github.com/ldakhoa/tether"
+  },
+  {
+    "createdAt": "2026-11-27T12:39:59Z",
+    "description": "AI-powered GitHub repository analyzer that uses specialized agents to detect security risks, evaluate code quality, understand architecture, and generate actionable engineering insights.",
+    "fullName": "Karthick-kannan-24/repomind-ai",
+    "license": null,
+    "updatedAt": "2026-12-06T15:22:03Z",
+    "url": "https://github.com/Karthick-kannan-24/repomind-ai"
+  },
+  {
+    "createdAt": "2026-12-06T15:23:45Z",
+    "description": "Test-focused agent skills. Currently: functional-test-case-gen — traceable test case generation with code-level oracles.",
+    "fullName": "cockroach-man/-skills",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:04:47Z",
+    "url": "https://github.com/cockroach-man/-skills"
+  },
+  {
+    "createdAt": "2026-12-06T15:21:08Z",
+    "description": "Claude Code skill: run Claude in bulk over files (index, summarize, translate) with fewer input tokens, using parallel one-shot claude -p agents",
+    "fullName": "trungmartian/efficient-claude",
+    "license": "MIT",
+    "updatedAt": "2026-12-06T16:04:50Z",
+    "url": "https://github.com/trungmartian/efficient-claude"
+  },
+  {
+    "createdAt": "2026-12-05T13:57:24Z",
+    "description": "Local-first configuration linter for AI coding agents and MCP",
+    "fullName": "rossell93/configward",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T19:45:18Z",
+    "url": "https://github.com/rossell93/configward"
+  },
+  {
+    "createdAt": "2026-12-05T04:37:50Z",
+    "description": "Measure the complexity, cohesion, and coupling of Go code, with fix plans for coding agents",
+    "fullName": "fummicc1/calipers-go",
+    "license": "MIT",
+    "updatedAt": "2026-12-05T04:38:04Z",
+    "url": "https://github.com/fummicc1/calipers-go"
+  }
+]
