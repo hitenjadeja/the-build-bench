@@ -1,6 +1,6 @@
 # Harness discovery evidence report
 
-Run date: 2026-11-30
+Run date: 2026-12-07
 
 This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 
@@ -23,6 +23,7 @@ This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 - RunVSAgent (wecode-ai): repository identity, canonical URL
 - agent-kanban (saltbo): repository identity, canonical URL, normalised name + company
 - opencode (anomalyco): repository identity, canonical URL
+- gstack (garrytan): repository identity, canonical URL, normalised name + company
 - codex (openai): repository identity, normalised name + company
 - pi (earendil-works): repository identity, canonical URL, normalised name + company
 - agent-skills (addyosmani): repository identity
@@ -33,7 +34,6 @@ This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 - herdr (herdrdev): repository identity, canonical URL
 - Codewhale (codewhale-hq): canonical URL
 - oh-my-pi (can1357): repository identity, normalised name + company
-- continue (continuedev): repository identity, normalised name + company
 
 ## Fuzzy flags
 

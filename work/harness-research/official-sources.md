@@ -1,7 +1,7 @@
 # official-sources
 
 Status: COMPLETE
-Run date: 2026-11-30
+Run date: 2026-12-07
 Mode: network dry run
 
 | name | company | capability | canonical URL | repository URL | evidence URL | notes |
@@ -419,6 +419,12 @@ Mode: network dry run
 | bailout | storozhenko98 | Tool use, Terminal automation, Agent orchestration | https://bailout.dev/ | https://github.com/storozhenko98/bailout | https://bailout.dev/ | Published source-verified; last verified 2026-11-27. |
 | Lancer Harness | raylee-ai | Agent orchestration, Context management, Safety & approvals | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | Published source-verified; last verified 2026-11-27. |
 | Hero Agent | Hero Studios | Agent orchestration, Context management, Repository operations | https://herostudios.dev/products/hero-agent/ | null | https://herostudios.dev/products/hero-agent/ | Published source-verified; last verified 2026-11-27. |
+| Freehand | Microsoft | Tool use, Context management | https://github.com/microsoft/FreeHand | https://github.com/microsoft/FreeHand | https://github.com/microsoft/FreeHand | Published source-verified; last verified 2026-12-04. |
+| OpenProgram | FuzzyKuji | Agent orchestration, Tool use, Context management | https://github.com/FuzzyKuji/OpenProgram | https://github.com/FuzzyKuji/OpenProgram | https://github.com/FuzzyKuji/OpenProgram | Published source-verified; last verified 2026-12-04. |
+| Codorq | Codorq | Agent orchestration, Multi-agent orchestration, Memory & state, Code review | https://codorq.dev | https://github.com/codorq/codorq | https://github.com/codorq/codorq | Published source-verified; last verified 2026-12-06. |
+| AgentHead | Harsh Singh | Context management, Memory & state, MCP & extensions, Repository operations | https://singhharsh1708.github.io/agenthead/ | https://github.com/singhharsh1708/agenthead | https://github.com/singhharsh1708/agenthead | Published source-verified; last verified 2026-12-06. |
+| Dispach | Blivius | Agent runtime, Memory & state, Tool orchestration, Safety & approvals | https://dispach.blivius.com | https://github.com/Blivius/dispach | https://github.com/Blivius/dispach | Published source-verified; last verified 2026-12-06. |
+| Conchbase | Conchbase | Agent loop, Agent runtime, Tool orchestration, Safety & approvals, Persistent execution | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | Published source-verified; last verified 2026-12-06. |
 | Codex | OpenAI | Repository operations | https://developers.openai.com/codex/ | https://github.com/openai/codex | https://github.com/openai/codex | Repository identity reachable; default branch main. |
 | Claude Code | Anthropic | Repository operations | https://code.claude.com/docs/en/overview | https://github.com/anthropics/claude-code | https://github.com/anthropics/claude-code | Repository identity reachable; default branch main. |
 | Grok Build | SpaceXAI | Repository operations | https://x.ai/cli | https://github.com/xai-org/grok-build | https://github.com/xai-org/grok-build | Repository identity reachable; default branch main. |
@@ -796,3 +802,9 @@ Mode: network dry run
 | Agent Loop | yusugomori | Agent orchestration | https://agent-loop.dev/ | https://github.com/yusugomori/agent-loop | https://github.com/yusugomori/agent-loop | Repository identity reachable; default branch main. |
 | bailout | storozhenko98 | Tool use | https://bailout.dev/ | https://github.com/storozhenko98/bailout | https://github.com/storozhenko98/bailout | Repository identity reachable; default branch main. |
 | Lancer Harness | raylee-ai | Agent orchestration | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | https://github.com/raylee-ai/lancer | Repository identity reachable; default branch main. |
+| Freehand | Microsoft | Tool use | https://github.com/microsoft/FreeHand | https://github.com/microsoft/FreeHand | https://github.com/microsoft/FreeHand | Repository identity reachable; default branch main. |
+| OpenProgram | FuzzyKuji | Agent orchestration | https://github.com/FuzzyKuji/OpenProgram | https://github.com/FuzzyKuji/OpenProgram | https://github.com/FuzzyKuji/OpenProgram | Repository identity reachable; default branch main. |
+| Codorq | Codorq | Agent orchestration | https://codorq.dev | https://github.com/codorq/codorq | https://github.com/codorq/codorq | Repository identity reachable; default branch main. |
+| AgentHead | Harsh Singh | Context management | https://singhharsh1708.github.io/agenthead/ | https://github.com/singhharsh1708/agenthead | https://github.com/singhharsh1708/agenthead | Repository identity reachable; default branch main. |
+| Dispach | Blivius | Agent runtime | https://dispach.blivius.com | https://github.com/Blivius/dispach | https://github.com/Blivius/dispach | Repository identity reachable; default branch development. |
+| Conchbase | Conchbase | Agent loop | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | Repository identity reachable; default branch main. |
