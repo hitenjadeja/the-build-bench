@@ -1797,5 +1797,26 @@
     "discoveredAt": "2026-12-06",
     "signalUrl": "https://github.com/wgytcdx/agent-console-oss",
     "reason": "Recent GitHub lane found an MIT local multi-agent console for parallel coding agents created 2026-12-05. Its name fuzzily matches the deferred LockedinLabs Agent Console record; confirm distinct identity, provenance and maintenance before promotion."
+  },
+  {
+    "name": "Terminess",
+    "url": "https://emergent.sh/news/terminess-harness-runs-official-claude-code",
+    "discoveredAt": "2026-12-11",
+    "signalUrl": "https://emergent.sh/news/terminess-harness-runs-official-claude-code",
+    "reason": "Press coverage of a November 18, 2026 Show HN describes an open-source terminal harness running the official Claude Code and Codex CLIs across machines. No official repository, product page or license was found; locate the primary source before promotion."
+  },
+  {
+    "name": "Open Factory Spec (Warp)",
+    "url": "https://github.com/warpdotdev/open-factory-spec",
+    "discoveredAt": "2026-12-11",
+    "signalUrl": "https://github.com/warpdotdev/open-factory-spec",
+    "reason": "Official Warp MIT repository created 2026-12-09 defining software factories (workers, runners, automations, scorers, benchmarks) as code. It is a specification with two commits and overlaps the cataloged Warp Factories record; decide whether it is a distinct entry or a source for Warp Factories."
+  },
+  {
+    "name": "Temporal Agent Harness",
+    "url": "https://github.com/temporal-community/temporal-agent-harness",
+    "discoveredAt": "2026-12-11",
+    "signalUrl": "https://temporal.io/blog/temporal-agent-harness-durable-agent-infrastructure.md",
+    "reason": "Temporal blog (August 20, 2026) describes a durable-execution harness around existing agent SDKs with tool approval policies and multi-turn orchestration; it is missing from the catalog but outside this sweep window, and the repository license and maintenance were not reviewed (repository host blocked in the cloud run)."
   }
 ]

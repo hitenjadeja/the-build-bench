@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-11",
   "sources": [
     {
       "name": "best-of-Agent-Harnesses",
@@ -14098,6 +14098,212 @@
       "provenance": "independent-discovery",
       "discoveredDate": "2026-12-06",
       "lastVerifiedDate": "2026-12-06"
+    },
+    {
+      "id": "aidotnet-octopus",
+      "name": "Octopus",
+      "company": "AIDotNet",
+      "description": "An open-source agentic development environment that organizes terminals, dozens of coding agent CLIs, Git worktrees, sandboxes and remote devices by project, with an ACP visual mode, permission approvals and parallel agents on isolated branches.",
+      "capabilities": [
+        "Multi-agent orchestration",
+        "Session management",
+        "Repository isolation",
+        "Remote execution"
+      ],
+      "languages": [
+        "C#"
+      ],
+      "license": "MIT",
+      "availability": "open-source",
+      "officialUrl": "https://octoterm.si/en",
+      "repositoryUrl": "https://github.com/AIDotNet/Octopus",
+      "monogram": "OC",
+      "tags": [
+        "ade",
+        "coding agents",
+        "acp"
+      ],
+      "sourceKind": "repository and product site",
+      "sourceUrls": [
+        "https://github.com/AIDotNet/Octopus",
+        "https://github.com/AIDotNet/Octopus/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "keli-wen-cospan",
+      "name": "Cospan",
+      "company": "Keli Wen",
+      "description": "A zero-dependency CLI, host plugin and MCP server for cross-harness orchestration. A host coding agent delegates background tasks to Codex, Claude Code, Antigravity, DeepSeek Harness or Grok Build and composes them into programmable workflows.",
+      "capabilities": [
+        "Multi-agent orchestration",
+        "Agent handoffs",
+        "MCP & extensions",
+        "Background agents"
+      ],
+      "languages": [
+        "JavaScript"
+      ],
+      "license": "MIT",
+      "availability": "open-source",
+      "officialUrl": "https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/",
+      "repositoryUrl": "https://github.com/keli-wen/cospan",
+      "monogram": "CS",
+      "tags": [
+        "cross-harness",
+        "agent orchestrator",
+        "mcp"
+      ],
+      "sourceKind": "repository and author post",
+      "sourceUrls": [
+        "https://github.com/keli-wen/cospan",
+        "https://github.com/keli-wen/cospan/blob/master/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "ysunyang4-nexus",
+      "name": "Nexus",
+      "company": "ysunyang4",
+      "description": "A local execution layer that separates model reasoning from tool execution. Web assistants, local LLMs and MCP coding agents share a user-governed runtime with an action ledger, checkpoints and rollback, persistent tasks and project memory.",
+      "capabilities": [
+        "Agent runtime",
+        "Persistent execution",
+        "Memory & state",
+        "MCP & extensions"
+      ],
+      "languages": [
+        "TypeScript"
+      ],
+      "license": "AGPL-3.0",
+      "availability": "open-source",
+      "officialUrl": "https://github.com/ysunyang4/Nexus",
+      "repositoryUrl": "https://github.com/ysunyang4/Nexus",
+      "monogram": "NX",
+      "tags": [
+        "agent runtime",
+        "local-first",
+        "mcp"
+      ],
+      "sourceKind": "repository",
+      "sourceUrls": [
+        "https://github.com/ysunyang4/Nexus",
+        "https://github.com/ysunyang4/Nexus/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "awslabs-codekb",
+      "name": "CodeKB",
+      "company": "AWS Labs",
+      "description": "Cross-repository code understanding for agents and software factories. It selects the repositories relevant to a task, generates architecture overviews, offers semantic code search and impact analysis, and grounds coding agents through MCP.",
+      "capabilities": [
+        "Context management",
+        "Code intelligence",
+        "MCP & extensions",
+        "Repository operations"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": "Apache-2.0",
+      "availability": "open-source",
+      "officialUrl": "https://github.com/awslabs/codekb",
+      "repositoryUrl": "https://github.com/awslabs/codekb",
+      "monogram": "CK",
+      "tags": [
+        "context layer",
+        "code understanding",
+        "aws"
+      ],
+      "sourceKind": "official vendor repository",
+      "sourceUrls": [
+        "https://github.com/awslabs/codekb",
+        "https://github.com/awslabs/codekb/blob/main/LICENSE"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "relai-ai-agent-eval-loop",
+      "name": "RELAI Agent Eval Loop",
+      "company": "RELAI",
+      "description": "A plugin and skill set for coding agents that builds evals from traces, code and coding sessions, checks and freezes graders, runs them in Harbor containers, and measures whether a model, instruction file or skill improves an agent.",
+      "capabilities": [
+        "Evaluation",
+        "Evaluation loops",
+        "Benchmarking",
+        "Skill management"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "license": "Apache-2.0",
+      "availability": "open-source",
+      "officialUrl": "https://relai.ai",
+      "repositoryUrl": "https://github.com/relai-ai/agent-eval-loop",
+      "monogram": "RE",
+      "tags": [
+        "evals",
+        "coding agents",
+        "plugin"
+      ],
+      "sourceKind": "repository and product site",
+      "sourceUrls": [
+        "https://github.com/relai-ai/agent-eval-loop",
+        "https://github.com/relai-ai/agent-eval-loop/blob/main/LICENSE",
+        "https://relai.ai"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
+    },
+    {
+      "id": "y5ez3g-facadecode",
+      "name": "Facade Code",
+      "company": "Facade Code",
+      "description": "A Rust agent collaboration framework and IDE agent panel. It runs Claude Code, Codex and other CLIs in their own PTYs, lets agents start and operate other agents, and links machines over SSH into a distributed agent mesh.",
+      "capabilities": [
+        "Multi-agent orchestration",
+        "Session management",
+        "Remote execution",
+        "IDE integration"
+      ],
+      "languages": [
+        "Rust"
+      ],
+      "license": "MIT",
+      "availability": "open-source",
+      "officialUrl": "https://facadecode.com",
+      "repositoryUrl": "https://github.com/y5ez3g/facadecode",
+      "monogram": "FC",
+      "tags": [
+        "agent mesh",
+        "ide panel",
+        "coding agents"
+      ],
+      "sourceKind": "repository and product site",
+      "sourceUrls": [
+        "https://github.com/y5ez3g/facadecode",
+        "https://github.com/y5ez3g/facadecode/blob/main/LICENSE.txt",
+        "https://facadecode.com"
+      ],
+      "reviewStatus": "source-verified",
+      "provenance": "independent-discovery",
+      "discoveredDate": "2026-12-11",
+      "lastVerifiedDate": "2026-12-11"
     }
   ]
 }
