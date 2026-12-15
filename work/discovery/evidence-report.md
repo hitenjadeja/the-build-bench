@@ -1,11 +1,11 @@
 # Harness discovery evidence report
 
-Run date: 2026-12-07
+Run date: 2026-12-15
 
 This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 
-- Proposed candidates: 18
-- Exact duplicates excluded: 23
+- Proposed candidates: 20
+- Exact duplicates excluded: 22
 - Fuzzy matches flagged, never merged: 0
 - Partial lanes: none
 
@@ -19,9 +19,8 @@ This is a dry research artifact. It does not modify `data/harnesses.v1.json`.
 - Empryo (proxysoul): repository identity, canonical URL, normalised name + company
 - PiDeck (ayuayue): repository identity, normalised name + company
 - pi-web (jmfederico): repository identity, canonical URL, normalised name + company
-- sno-station-skills (sno-ai): canonical URL
-- RunVSAgent (wecode-ai): repository identity, canonical URL
-- agent-kanban (saltbo): repository identity, canonical URL, normalised name + company
+- agent-skills (sno-ai): canonical URL
+- facadecode (y5ez3g): repository identity, canonical URL
 - opencode (anomalyco): repository identity, canonical URL
 - gstack (garrytan): repository identity, canonical URL, normalised name + company
 - codex (openai): repository identity, normalised name + company

@@ -1,7 +1,7 @@
 # official-sources
 
 Status: COMPLETE
-Run date: 2026-12-07
+Run date: 2026-12-15
 Mode: network dry run
 
 | name | company | capability | canonical URL | repository URL | evidence URL | notes |
@@ -425,6 +425,12 @@ Mode: network dry run
 | AgentHead | Harsh Singh | Context management, Memory & state, MCP & extensions, Repository operations | https://singhharsh1708.github.io/agenthead/ | https://github.com/singhharsh1708/agenthead | https://github.com/singhharsh1708/agenthead | Published source-verified; last verified 2026-12-06. |
 | Dispach | Blivius | Agent runtime, Memory & state, Tool orchestration, Safety & approvals | https://dispach.blivius.com | https://github.com/Blivius/dispach | https://github.com/Blivius/dispach | Published source-verified; last verified 2026-12-06. |
 | Conchbase | Conchbase | Agent loop, Agent runtime, Tool orchestration, Safety & approvals, Persistent execution | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | Published source-verified; last verified 2026-12-06. |
+| Octopus | AIDotNet | Multi-agent orchestration, Session management, Repository isolation, Remote execution | https://octoterm.si/en | https://github.com/AIDotNet/Octopus | https://github.com/AIDotNet/Octopus | Published source-verified; last verified 2026-12-11. |
+| Cospan | Keli Wen | Multi-agent orchestration, Agent handoffs, MCP & extensions, Background agents | https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/ | https://github.com/keli-wen/cospan | https://github.com/keli-wen/cospan | Published source-verified; last verified 2026-12-11. |
+| Nexus | ysunyang4 | Agent runtime, Persistent execution, Memory & state, MCP & extensions | https://github.com/ysunyang4/Nexus | https://github.com/ysunyang4/Nexus | https://github.com/ysunyang4/Nexus | Published source-verified; last verified 2026-12-11. |
+| CodeKB | AWS Labs | Context management, Code intelligence, MCP & extensions, Repository operations | https://github.com/awslabs/codekb | https://github.com/awslabs/codekb | https://github.com/awslabs/codekb | Published source-verified; last verified 2026-12-11. |
+| RELAI Agent Eval Loop | RELAI | Evaluation, Evaluation loops, Benchmarking, Skill management | https://relai.ai | https://github.com/relai-ai/agent-eval-loop | https://github.com/relai-ai/agent-eval-loop | Published source-verified; last verified 2026-12-11. |
+| Facade Code | Facade Code | Multi-agent orchestration, Session management, Remote execution, IDE integration | https://facadecode.com | https://github.com/y5ez3g/facadecode | https://github.com/y5ez3g/facadecode | Published source-verified; last verified 2026-12-11. |
 | Codex | OpenAI | Repository operations | https://developers.openai.com/codex/ | https://github.com/openai/codex | https://github.com/openai/codex | Repository identity reachable; default branch main. |
 | Claude Code | Anthropic | Repository operations | https://code.claude.com/docs/en/overview | https://github.com/anthropics/claude-code | https://github.com/anthropics/claude-code | Repository identity reachable; default branch main. |
 | Grok Build | SpaceXAI | Repository operations | https://x.ai/cli | https://github.com/xai-org/grok-build | https://github.com/xai-org/grok-build | Repository identity reachable; default branch main. |
@@ -510,7 +516,7 @@ Mode: network dry run
 | rasa | RasaHQ | Agent framework | https://github.com/RasaHQ/rasa | https://github.com/RasaHQ/rasa | https://github.com/RasaHQ/rasa | Repository identity reachable; default branch 3.6.x. |
 | Google ADK | Google | Agent framework | https://github.com/google/adk-python | https://github.com/google/adk-python | https://github.com/google/adk-python | Repository identity reachable; default branch main. |
 | botpress | Botpress | Agent framework | https://github.com/botpress/botpress | https://github.com/botpress/botpress | https://github.com/botpress/botpress | Repository identity reachable; default branch master. |
-| R2R | SciPhi AI | Agent framework | https://github.com/SciPhi-AI/R2R | https://github.com/SciPhi-AI/R2R | https://github.com/SciPhi-AI/R2R | Repository identity reachable; default branch main. |
+| R2R | SciPhi AI | Agent framework | https://github.com/SciPhi-AI/R2R | https://github.com/SciPhi-AI/R2R | https://github.com/ehl-markets/R2R | Repository identity reachable; default branch main. |
 | agent-squad | 2FastLabs | Agent framework | https://github.com/2FastLabs/agent-squad | https://github.com/2FastLabs/agent-squad | https://github.com/2FastLabs/agent-squad | Repository identity reachable; default branch main. |
 | AgentVerse | OpenBMB | Agent framework | https://github.com/OpenBMB/AgentVerse | https://github.com/OpenBMB/AgentVerse | https://github.com/OpenBMB/AgentVerse | Repository identity reachable; default branch main. |
 | youtu-agent | TencentCloudADP | Agent framework | https://github.com/TencentCloudADP/youtu-agent | https://github.com/TencentCloudADP/youtu-agent | https://github.com/TencentCloudADP/youtu-agent | Repository identity reachable; default branch main. |
@@ -644,7 +650,7 @@ Mode: network dry run
 | Empryo | proxysoul | Repository operations | https://empryo.com/ | https://github.com/proxysoul/Empryo | https://github.com/proxysoul/Empryo | Repository identity reachable; default branch main. |
 | PiDeck | ayuayue | Session management | https://ayuayue.github.io/PiDeck/ | https://github.com/ayuayue/PiDeck | https://github.com/ayuayue/PiDeck | Repository identity reachable; default branch main. |
 | pi-web | jmfederico | Persistent execution | https://pi-web.dev/ | https://github.com/jmfederico/pi-web | https://github.com/jmfederico/pi-web | Repository identity reachable; default branch main. |
-| h5i | h5i | Browser automation | https://h5i.dev | https://github.com/h5i-dev/h5i | https://github.com/h5i-dev/h5i | Repository identity reachable; default branch main. |
+| h5i | h5i | Browser automation | https://h5i.dev | https://github.com/h5i-dev/h5i | https://github.com/nocompiler-dev/h5i | Repository identity reachable; default branch main. |
 | agent-kanban | saltbo | Task orchestration | https://agent-kanban.dev | https://github.com/saltbo/agent-kanban | https://github.com/saltbo/agent-kanban | Repository identity reachable; default branch main. |
 | vix | get-vix | Repository operations | https://getvix.dev | https://github.com/get-vix/vix | https://github.com/get-vix/vix | Repository identity reachable; default branch main. |
 | Oh My OpenAgent | Sisyphus Labs | Multi-agent workflows | https://omo.dev | https://github.com/code-yeongyu/oh-my-openagent | https://github.com/code-yeongyu/oh-my-openagent | Repository identity reachable; default branch dev. |
@@ -808,3 +814,9 @@ Mode: network dry run
 | AgentHead | Harsh Singh | Context management | https://singhharsh1708.github.io/agenthead/ | https://github.com/singhharsh1708/agenthead | https://github.com/singhharsh1708/agenthead | Repository identity reachable; default branch main. |
 | Dispach | Blivius | Agent runtime | https://dispach.blivius.com | https://github.com/Blivius/dispach | https://github.com/Blivius/dispach | Repository identity reachable; default branch development. |
 | Conchbase | Conchbase | Agent loop | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | https://github.com/2648782102/conchbase | Repository identity reachable; default branch main. |
+| Octopus | AIDotNet | Multi-agent orchestration | https://octoterm.si/en | https://github.com/AIDotNet/Octopus | https://github.com/AIDotNet/Octopus | Repository identity reachable; default branch main. |
+| Cospan | Keli Wen | Multi-agent orchestration | https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/ | https://github.com/keli-wen/cospan | https://github.com/keli-wen/cospan | Repository identity reachable; default branch master. |
+| Nexus | ysunyang4 | Agent runtime | https://github.com/ysunyang4/Nexus | https://github.com/ysunyang4/Nexus | https://github.com/ysunyang4/Nexus | Repository identity reachable; default branch main. |
+| CodeKB | AWS Labs | Context management | https://github.com/awslabs/codekb | https://github.com/awslabs/codekb | https://github.com/awslabs/codekb | Repository identity reachable; default branch main. |
+| RELAI Agent Eval Loop | RELAI | Evaluation | https://relai.ai | https://github.com/relai-ai/agent-eval-loop | https://github.com/relai-ai/agent-eval-loop | Repository identity reachable; default branch main. |
+| Facade Code | Facade Code | Multi-agent orchestration | https://facadecode.com | https://github.com/y5ez3g/facadecode | https://github.com/y5ez3g/facadecode | Repository identity reachable; default branch main. |
